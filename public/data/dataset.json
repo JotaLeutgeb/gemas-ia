@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:35:47.555Z",
+  "generatedAt": "2026-11-30T17:27:14.949Z",
   "schemaVersion": 3,
   "sources": {
     "openrouter": {
@@ -17,10 +17,10 @@
       "fetchedAt": "2026-11-29T15:35:46.855Z"
     },
     "benchmarks": {
-      "lastSnapshot": "2026-11-23",
+      "lastSnapshot": "2026-11-30",
       "ok": true,
       "errors": [],
-      "fetchedAt": "2026-11-23T16:29:36.540Z"
+      "fetchedAt": "2026-11-30T17:27:13.940Z"
     }
   },
   "totals": {
@@ -35369,7 +35369,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 23,
-      "valueRank": 22,
+      "valueRank": 20,
       "valueScore": 81.141078
     },
     {
@@ -49995,6 +49995,33 @@
           "organization": "Google DeepMind",
           "source": "epoch",
           "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 31.166666666666664,
+          "rawScore": 0.31166666666666665,
+          "releaseDate": "2026-11-10",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 25,
+          "rawScore": 0.25,
+          "releaseDate": "2026-11-10",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 37.333333333333336,
+          "rawScore": 0.37333333333333335,
+          "releaseDate": "2026-11-10",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
         }
       ],
       "onEfficiencyFrontier": false,
@@ -60840,6 +60867,33 @@
           "benchmark": "simpleqa_verified",
           "score": 76,
           "rawScore": 0.76,
+          "releaseDate": "2026-10-13",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 16.666666666666668,
+          "rawScore": 0.16666666666666669,
+          "releaseDate": "2026-10-13",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 13.333333333333334,
+          "rawScore": 0.13333333333333333,
+          "releaseDate": "2026-10-13",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 20,
+          "rawScore": 0.2,
           "releaseDate": "2026-10-13",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -77319,3032 +77373,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 60,
-      "valueRank": 10,
-      "valueScore": 201.503173
-    },
-    {
-      "matchKey": "zaiglm53flash",
-      "urlSlug": "z-ai-glm-5-3-flash",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "labId": "zhipu",
-      "labLabel": "Z.ai (Zhipu)",
-      "provider": "z-ai",
-      "createdAt": "2026-08-26T13:59:01.000Z",
-      "contextLength": 1048576,
-      "promptUsdPerM": 0.15,
-      "completionUsdPerM": 0.5,
-      "blendedUsdPerM": 0.2375,
-      "links": {
-        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flash"
-      },
-      "series": {
-        "usageTokens": [
-          {
-            "date": "2026-08-26",
-            "value": 360760043126
-          },
-          {
-            "date": "2026-08-27",
-            "value": 1380964831877
-          },
-          {
-            "date": "2026-08-28",
-            "value": 1556774182660
-          },
-          {
-            "date": "2026-08-29",
-            "value": 1322948887485
-          },
-          {
-            "date": "2026-08-30",
-            "value": 1536762258643
-          },
-          {
-            "date": "2026-08-31",
-            "value": 1979092565477
-          },
-          {
-            "date": "2026-09-01",
-            "value": 1872948241668
-          },
-          {
-            "date": "2026-09-02",
-            "value": 1791420461439
-          },
-          {
-            "date": "2026-09-03",
-            "value": 1888512106663
-          },
-          {
-            "date": "2026-09-04",
-            "value": 1922687542042
-          },
-          {
-            "date": "2026-09-05",
-            "value": 1466818656113
-          },
-          {
-            "date": "2026-09-06",
-            "value": 1472192943090
-          },
-          {
-            "date": "2026-09-07",
-            "value": 1821445258438
-          },
-          {
-            "date": "2026-09-08",
-            "value": 1808250248971
-          },
-          {
-            "date": "2026-09-09",
-            "value": 1951528306504
-          },
-          {
-            "date": "2026-09-10",
-            "value": 1821255463174
-          },
-          {
-            "date": "2026-09-11",
-            "value": 1735864603429
-          },
-          {
-            "date": "2026-09-12",
-            "value": 1343229501205
-          },
-          {
-            "date": "2026-09-13",
-            "value": 1408200876929
-          },
-          {
-            "date": "2026-09-14",
-            "value": 1577050969622
-          },
-          {
-            "date": "2026-09-15",
-            "value": 1585636122986
-          },
-          {
-            "date": "2026-09-16",
-            "value": 1798851266835
-          },
-          {
-            "date": "2026-09-17",
-            "value": 1964603439979
-          },
-          {
-            "date": "2026-09-18",
-            "value": 1944494628152
-          },
-          {
-            "date": "2026-09-19",
-            "value": 2685459930903
-          },
-          {
-            "date": "2026-09-20",
-            "value": 2515123497699
-          },
-          {
-            "date": "2026-09-21",
-            "value": 4362717938367
-          },
-          {
-            "date": "2026-09-22",
-            "value": 3153115211486
-          },
-          {
-            "date": "2026-09-23",
-            "value": 2409694696523
-          },
-          {
-            "date": "2026-09-24",
-            "value": 1964153145155
-          },
-          {
-            "date": "2026-09-25",
-            "value": 2126728706421
-          },
-          {
-            "date": "2026-09-26",
-            "value": 1282011293247
-          },
-          {
-            "date": "2026-09-27",
-            "value": 1018265702294
-          },
-          {
-            "date": "2026-09-28",
-            "value": 1317250703656
-          },
-          {
-            "date": "2026-09-29",
-            "value": 1503521835069
-          },
-          {
-            "date": "2026-09-30",
-            "value": 1421695513697
-          },
-          {
-            "date": "2026-10-01",
-            "value": 1479789246190
-          },
-          {
-            "date": "2026-10-02",
-            "value": 1650868242738
-          },
-          {
-            "date": "2026-10-03",
-            "value": 1174693172798
-          },
-          {
-            "date": "2026-10-04",
-            "value": 1185380576794
-          },
-          {
-            "date": "2026-10-05",
-            "value": 1603476115426
-          },
-          {
-            "date": "2026-10-06",
-            "value": 1673194955545
-          },
-          {
-            "date": "2026-10-07",
-            "value": 1724149948224
-          },
-          {
-            "date": "2026-10-08",
-            "value": 1829336671487
-          },
-          {
-            "date": "2026-10-09",
-            "value": 2008077801909
-          },
-          {
-            "date": "2026-10-10",
-            "value": 1604367743946
-          },
-          {
-            "date": "2026-10-11",
-            "value": 1793004227955
-          },
-          {
-            "date": "2026-10-12",
-            "value": 2033311942256
-          },
-          {
-            "date": "2026-10-13",
-            "value": 1874361498272
-          },
-          {
-            "date": "2026-10-14",
-            "value": 1797296946947
-          },
-          {
-            "date": "2026-10-15",
-            "value": 1835073401994
-          },
-          {
-            "date": "2026-10-16",
-            "value": 1737946577166
-          },
-          {
-            "date": "2026-10-17",
-            "value": 1526375287786
-          },
-          {
-            "date": "2026-10-18",
-            "value": 1426914694347
-          },
-          {
-            "date": "2026-10-19",
-            "value": 1742144787145
-          },
-          {
-            "date": "2026-10-20",
-            "value": 1527645990143
-          },
-          {
-            "date": "2026-10-21",
-            "value": 1541090577880
-          },
-          {
-            "date": "2026-10-22",
-            "value": 1913901671523
-          },
-          {
-            "date": "2026-10-23",
-            "value": 2178011369327
-          },
-          {
-            "date": "2026-10-24",
-            "value": 2211131930448
-          },
-          {
-            "date": "2026-10-25",
-            "value": 2121939508169
-          },
-          {
-            "date": "2026-10-26",
-            "value": 2272825293576
-          },
-          {
-            "date": "2026-10-27",
-            "value": 1874714411464
-          },
-          {
-            "date": "2026-10-28",
-            "value": 2430423748498
-          },
-          {
-            "date": "2026-10-29",
-            "value": 2522694994205
-          },
-          {
-            "date": "2026-10-30",
-            "value": 2663747650665
-          },
-          {
-            "date": "2026-10-31",
-            "value": 1832566329594
-          },
-          {
-            "date": "2026-11-01",
-            "value": 1410424532927
-          },
-          {
-            "date": "2026-11-02",
-            "value": 2584995378456
-          },
-          {
-            "date": "2026-11-03",
-            "value": 2966090745606
-          },
-          {
-            "date": "2026-11-04",
-            "value": 1920805906147
-          },
-          {
-            "date": "2026-11-05",
-            "value": 1636271588986
-          },
-          {
-            "date": "2026-11-06",
-            "value": 1707604876414
-          },
-          {
-            "date": "2026-11-07",
-            "value": 1279666599538
-          },
-          {
-            "date": "2026-11-08",
-            "value": 1126842492745
-          },
-          {
-            "date": "2026-11-09",
-            "value": 1506014993791
-          },
-          {
-            "date": "2026-11-10",
-            "value": 2102736410600
-          },
-          {
-            "date": "2026-11-11",
-            "value": 2607497635008
-          },
-          {
-            "date": "2026-11-12",
-            "value": 1639962442698
-          },
-          {
-            "date": "2026-11-13",
-            "value": 1539113649632
-          },
-          {
-            "date": "2026-11-14",
-            "value": 1331706583777
-          },
-          {
-            "date": "2026-11-15",
-            "value": 1175979349708
-          },
-          {
-            "date": "2026-11-16",
-            "value": 1408889717345
-          },
-          {
-            "date": "2026-11-17",
-            "value": 1843862210587
-          },
-          {
-            "date": "2026-11-18",
-            "value": 1924980848950
-          },
-          {
-            "date": "2026-11-19",
-            "value": 1465926102868
-          },
-          {
-            "date": "2026-11-20",
-            "value": 1626416814611
-          },
-          {
-            "date": "2026-11-21",
-            "value": 2180688924329
-          },
-          {
-            "date": "2026-11-22",
-            "value": 1780042519850
-          },
-          {
-            "date": "2026-11-23",
-            "value": 2039232585468
-          },
-          {
-            "date": "2026-11-24",
-            "value": 2175337844774
-          },
-          {
-            "date": "2026-11-25",
-            "value": 1871173267769
-          },
-          {
-            "date": "2026-11-26",
-            "value": 1872678426762
-          },
-          {
-            "date": "2026-11-27",
-            "value": 1278423196247
-          },
-          {
-            "date": "2026-11-28",
-            "value": 1190308112827
-          }
-        ],
-        "promptUsdPerM": [
-          {
-            "date": "2026-08-27",
-            "value": 0.075
-          },
-          {
-            "date": "2026-08-28",
-            "value": 0.075
-          },
-          {
-            "date": "2026-08-29",
-            "value": 0.075
-          },
-          {
-            "date": "2026-08-30",
-            "value": 0.075
-          },
-          {
-            "date": "2026-08-31",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-01",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-02",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-03",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-04",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-05",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-06",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-07",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-08",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-09",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-10",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-11",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-12",
-            "value": 0.075
-          },
-          {
-            "date": "2026-09-13",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-14",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-15",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-16",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-17",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-18",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-19",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-20",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-21",
-            "value": 0.09
-          },
-          {
-            "date": "2026-09-22",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-23",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-24",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-25",
-            "value": 0.045
-          },
-          {
-            "date": "2026-09-26",
-            "value": 0.04
-          },
-          {
-            "date": "2026-09-27",
-            "value": 0.045
-          },
-          {
-            "date": "2026-09-28",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-29",
-            "value": 0.15
-          },
-          {
-            "date": "2026-09-30",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-01",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-02",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-03",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-04",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-05",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-06",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-07",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-08",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-09",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-10",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-11",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-12",
-            "value": 0.0232
-          },
-          {
-            "date": "2026-10-13",
-            "value": 0.0261
-          },
-          {
-            "date": "2026-10-14",
-            "value": 0.036
-          },
-          {
-            "date": "2026-10-15",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-16",
-            "value": 0.0134
-          },
-          {
-            "date": "2026-10-17",
-            "value": 0.0226
-          },
-          {
-            "date": "2026-10-18",
-            "value": 0.048
-          },
-          {
-            "date": "2026-10-19",
-            "value": 0.048
-          },
-          {
-            "date": "2026-10-20",
-            "value": 0.037476
-          },
-          {
-            "date": "2026-10-21",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-22",
-            "value": 0.0052
-          },
-          {
-            "date": "2026-10-23",
-            "value": 0.0052
-          },
-          {
-            "date": "2026-10-24",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-25",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-26",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-27",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-28",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-29",
-            "value": 0.0457
-          },
-          {
-            "date": "2026-10-30",
-            "value": 0.15
-          },
-          {
-            "date": "2026-10-31",
-            "value": 0.0163
-          },
-          {
-            "date": "2026-11-01",
-            "value": 0.0285
-          },
-          {
-            "date": "2026-11-02",
-            "value": 0.0285
-          },
-          {
-            "date": "2026-11-03",
-            "value": 0.0313
-          },
-          {
-            "date": "2026-11-04",
-            "value": 0.0269
-          },
-          {
-            "date": "2026-11-05",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-06",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-07",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-08",
-            "value": 0.0335
-          },
-          {
-            "date": "2026-11-09",
-            "value": 0.0335
-          },
-          {
-            "date": "2026-11-10",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-11",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-12",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-13",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-14",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-15",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-16",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-17",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-18",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-19",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-20",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-21",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-22",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-23",
-            "value": 0.0399
-          },
-          {
-            "date": "2026-11-24",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-25",
-            "value": 0.12
-          },
-          {
-            "date": "2026-11-26",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-27",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-28",
-            "value": 0.15
-          },
-          {
-            "date": "2026-11-29",
-            "value": 0.15
-          }
-        ],
-        "completionUsdPerM": [
-          {
-            "date": "2026-08-27",
-            "value": 0.25
-          },
-          {
-            "date": "2026-08-28",
-            "value": 0.25
-          },
-          {
-            "date": "2026-08-29",
-            "value": 0.25
-          },
-          {
-            "date": "2026-08-30",
-            "value": 0.25
-          },
-          {
-            "date": "2026-08-31",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-01",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-02",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-03",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-04",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-05",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-06",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-07",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-08",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-09",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-10",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-11",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-12",
-            "value": 0.25
-          },
-          {
-            "date": "2026-09-13",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-14",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-15",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-16",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-17",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-18",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-19",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-20",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-21",
-            "value": 0.3
-          },
-          {
-            "date": "2026-09-22",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-23",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-24",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-25",
-            "value": 0.14
-          },
-          {
-            "date": "2026-09-26",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-27",
-            "value": 0.14
-          },
-          {
-            "date": "2026-09-28",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-29",
-            "value": 0.5
-          },
-          {
-            "date": "2026-09-30",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-01",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-02",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-03",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-04",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-05",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-06",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-07",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-08",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-09",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-10",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-11",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-12",
-            "value": 1.2
-          },
-          {
-            "date": "2026-10-13",
-            "value": 0.9
-          },
-          {
-            "date": "2026-10-14",
-            "value": 0.9
-          },
-          {
-            "date": "2026-10-15",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-16",
-            "value": 0.8192
-          },
-          {
-            "date": "2026-10-17",
-            "value": 0.3966
-          },
-          {
-            "date": "2026-10-18",
-            "value": 0.2
-          },
-          {
-            "date": "2026-10-19",
-            "value": 0.16
-          },
-          {
-            "date": "2026-10-20",
-            "value": 0.16
-          },
-          {
-            "date": "2026-10-21",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-22",
-            "value": 0.1985
-          },
-          {
-            "date": "2026-10-23",
-            "value": 0.1985
-          },
-          {
-            "date": "2026-10-24",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-25",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-26",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-27",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-28",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-29",
-            "value": 0.0742
-          },
-          {
-            "date": "2026-10-30",
-            "value": 0.5
-          },
-          {
-            "date": "2026-10-31",
-            "value": 0.1479
-          },
-          {
-            "date": "2026-11-01",
-            "value": 0.0923
-          },
-          {
-            "date": "2026-11-02",
-            "value": 0.0923
-          },
-          {
-            "date": "2026-11-03",
-            "value": 0.0846
-          },
-          {
-            "date": "2026-11-04",
-            "value": 0.0996
-          },
-          {
-            "date": "2026-11-05",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-06",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-07",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-08",
-            "value": 0.083
-          },
-          {
-            "date": "2026-11-09",
-            "value": 0.083
-          },
-          {
-            "date": "2026-11-10",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-11",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-12",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-13",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-14",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-15",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-16",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-17",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-18",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-19",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-20",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-21",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-22",
-            "value": 0.0784
-          },
-          {
-            "date": "2026-11-23",
-            "value": 0.074
-          },
-          {
-            "date": "2026-11-24",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-25",
-            "value": 0.38
-          },
-          {
-            "date": "2026-11-26",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-27",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-28",
-            "value": 0.5
-          },
-          {
-            "date": "2026-11-29",
-            "value": 0.5
-          }
-        ]
-      },
-      "metrics": {
-        "momentumUsage": -0.3638669161739759,
-        "forecastUsage90d": {
-          "center": 2015373406639.1392,
-          "low": 1506052423317.3948,
-          "high": 2696937971947.5107
-        },
-        "forecastUsage180d": {
-          "center": 2226589409001.737,
-          "low": 1663890356056.6553,
-          "high": 2979583587483.63
-        }
-      },
-      "quality": {
-        "index": 52.228333,
-        "source": "code-composite",
-        "general": null
-      },
-      "benchmarks": [
-        {
-          "benchmark": "arc_agi",
-          "score": 91,
-          "rawScore": 0.91,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 71.83333333333334,
-          "rawScore": 0.7183333333333335,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 46.99999999999999,
-          "rawScore": 0.4699999999999999,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 65.83333333333333,
-          "rawScore": 0.6583333333333333,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 50.138888888888886,
-          "rawScore": 0.5013888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 27.916666666666668,
-          "rawScore": 0.2791666666666667,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 37,
-          "rawScore": 0.37,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 19.1428571428571,
-          "rawScore": 0.191428571428571,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 14.5714285714286,
-          "rawScore": 0.145714285714286,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 40.14,
-          "rawScore": 0.40140000000000003,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 31.830000000000002,
-          "rawScore": 0.3183,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 17.073170731707318,
-          "rawScore": 0.17073170731707318,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 29.268292682926827,
-          "rawScore": 0.2926829268292683,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 55.78947368421052,
-          "rawScore": 0.5578947368421052,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 68.77192982456141,
-          "rawScore": 0.6877192982456141,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 97.22,
-          "rawScore": 97.22,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 11.03,
-          "rawScore": 11.03,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gdp_pdf",
-          "score": 36.6,
-          "rawScore": 0.36600000000000005,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.15151515151516,
-          "rawScore": 0.9015151515151515,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.9090909090909,
-          "rawScore": 0.9090909090909091,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 33,
-          "rawScore": 0.33,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 8,
-          "rawScore": 0.08,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 93.88888888888889,
-          "rawScore": 0.9388888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 91.11111111111111,
-          "rawScore": 0.9111111111111111,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 36.79,
-          "rawScore": 0.3679,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 34.52,
-          "rawScore": 0.34520000000000006,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 49,
-          "rawScore": 0.49,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 59.0277777777778,
-          "rawScore": 0.590277777777778,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 42.0138888888889,
-          "rawScore": 0.420138888888889,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "simpleqa_verified",
-          "score": 41,
-          "rawScore": 0.41,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "surface_evolver_bench",
-          "score": 52.5,
-          "rawScore": 0.525,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "webdev_arena",
-          "score": 1614.45,
-          "rawScore": 1614.45,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "weirdml",
-          "score": 75.4,
-          "rawScore": 0.7540000000000001,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        }
-      ],
-      "onEfficiencyFrontier": false,
-      "performanceRank": 61,
       "valueRank": 9,
-      "valueScore": 219.908771
-    },
-    {
-      "matchKey": "zaiglm53flashx",
-      "urlSlug": "z-ai-glm-5-3-flashx",
-      "name": "Z.ai: GLM 5.3 FlashX",
-      "labId": "zhipu",
-      "labLabel": "Z.ai (Zhipu)",
-      "provider": "z-ai",
-      "createdAt": "2026-09-18T15:07:00.000Z",
-      "contextLength": 1048576,
-      "promptUsdPerM": 0.37,
-      "completionUsdPerM": 1.25,
-      "blendedUsdPerM": 0.59,
-      "links": {
-        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flashx"
-      },
-      "series": {
-        "usageTokens": [
-          {
-            "date": "2026-09-22",
-            "value": 70380284716
-          },
-          {
-            "date": "2026-09-23",
-            "value": 57518748188
-          },
-          {
-            "date": "2026-09-29",
-            "value": 58622008450
-          }
-        ],
-        "promptUsdPerM": [
-          {
-            "date": "2026-09-19",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-20",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-21",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-22",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-23",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-24",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-25",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-26",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-27",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-28",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-29",
-            "value": 0.37
-          },
-          {
-            "date": "2026-09-30",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-01",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-02",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-03",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-04",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-05",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-06",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-07",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-08",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-09",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-10",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-11",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-12",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-13",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-14",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-15",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-16",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-17",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-18",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-19",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-20",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-21",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-22",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-23",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-24",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-25",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-26",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-27",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-28",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-29",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-30",
-            "value": 0.37
-          },
-          {
-            "date": "2026-10-31",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-01",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-02",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-03",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-04",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-05",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-06",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-07",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-08",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-09",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-10",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-11",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-12",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-13",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-14",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-15",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-16",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-17",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-18",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-19",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-20",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-21",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-22",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-23",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-24",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-25",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-26",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-27",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-28",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-29",
-            "value": 0.37
-          }
-        ],
-        "completionUsdPerM": [
-          {
-            "date": "2026-09-19",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-20",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-21",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-22",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-23",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-24",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-25",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-26",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-27",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-28",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-29",
-            "value": 1.25
-          },
-          {
-            "date": "2026-09-30",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-01",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-02",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-03",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-04",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-05",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-06",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-07",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-08",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-09",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-10",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-11",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-12",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-13",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-14",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-15",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-16",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-17",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-18",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-19",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-20",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-21",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-22",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-23",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-24",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-25",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-26",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-27",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-28",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-29",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-30",
-            "value": 1.25
-          },
-          {
-            "date": "2026-10-31",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-01",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-02",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-03",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-04",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-05",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-06",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-07",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-08",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-09",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-10",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-11",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-12",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-13",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-14",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-15",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-16",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-17",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-18",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-19",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-20",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-21",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-22",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-23",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-24",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-25",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-26",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-27",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-28",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-29",
-            "value": 1.25
-          }
-        ]
-      },
-      "metrics": {
-        "momentumUsage": null,
-        "forecastUsage90d": null,
-        "forecastUsage180d": null
-      },
-      "quality": {
-        "index": 52.228333,
-        "source": "code-composite",
-        "general": null
-      },
-      "benchmarks": [
-        {
-          "benchmark": "arc_agi",
-          "score": 91,
-          "rawScore": 0.91,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 71.83333333333334,
-          "rawScore": 0.7183333333333335,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 46.99999999999999,
-          "rawScore": 0.4699999999999999,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 65.83333333333333,
-          "rawScore": 0.6583333333333333,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 50.138888888888886,
-          "rawScore": 0.5013888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 27.916666666666668,
-          "rawScore": 0.2791666666666667,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 37,
-          "rawScore": 0.37,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 19.1428571428571,
-          "rawScore": 0.191428571428571,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 14.5714285714286,
-          "rawScore": 0.145714285714286,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 40.14,
-          "rawScore": 0.40140000000000003,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 31.830000000000002,
-          "rawScore": 0.3183,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 17.073170731707318,
-          "rawScore": 0.17073170731707318,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 29.268292682926827,
-          "rawScore": 0.2926829268292683,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 55.78947368421052,
-          "rawScore": 0.5578947368421052,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 68.77192982456141,
-          "rawScore": 0.6877192982456141,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 97.22,
-          "rawScore": 97.22,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 11.03,
-          "rawScore": 11.03,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gdp_pdf",
-          "score": 36.6,
-          "rawScore": 0.36600000000000005,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.15151515151516,
-          "rawScore": 0.9015151515151515,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.9090909090909,
-          "rawScore": 0.9090909090909091,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 33,
-          "rawScore": 0.33,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 8,
-          "rawScore": 0.08,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 93.88888888888889,
-          "rawScore": 0.9388888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 91.11111111111111,
-          "rawScore": 0.9111111111111111,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 36.79,
-          "rawScore": 0.3679,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 34.52,
-          "rawScore": 0.34520000000000006,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 49,
-          "rawScore": 0.49,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 59.0277777777778,
-          "rawScore": 0.590277777777778,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 42.0138888888889,
-          "rawScore": 0.420138888888889,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "simpleqa_verified",
-          "score": 41,
-          "rawScore": 0.41,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "surface_evolver_bench",
-          "score": 52.5,
-          "rawScore": 0.525,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "webdev_arena",
-          "score": 1614.45,
-          "rawScore": 1614.45,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "weirdml",
-          "score": 75.4,
-          "rawScore": 0.7540000000000001,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        }
-      ],
-      "onEfficiencyFrontier": false,
-      "performanceRank": 62,
-      "valueRank": 20,
-      "valueScore": 88.522598
-    },
-    {
-      "matchKey": "zaiglm53flashxlegal",
-      "urlSlug": "z-ai-glm-5-3-flashx-legal",
-      "name": "Z.ai: GLM 5.3 FlashX Legal",
-      "labId": "zhipu",
-      "labLabel": "Z.ai (Zhipu)",
-      "provider": "z-ai",
-      "createdAt": "2026-11-02T13:29:14.000Z",
-      "contextLength": 1048576,
-      "promptUsdPerM": 0.37,
-      "completionUsdPerM": 1.25,
-      "blendedUsdPerM": 0.59,
-      "links": {
-        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal"
-      },
-      "series": {
-        "usageTokens": [],
-        "promptUsdPerM": [
-          {
-            "date": "2026-11-02",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-03",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-04",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-05",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-06",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-07",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-08",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-09",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-10",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-11",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-12",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-13",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-14",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-15",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-16",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-17",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-18",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-19",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-20",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-21",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-22",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-23",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-24",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-25",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-26",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-27",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-28",
-            "value": 0.37
-          },
-          {
-            "date": "2026-11-29",
-            "value": 0.37
-          }
-        ],
-        "completionUsdPerM": [
-          {
-            "date": "2026-11-02",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-03",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-04",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-05",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-06",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-07",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-08",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-09",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-10",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-11",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-12",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-13",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-14",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-15",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-16",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-17",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-18",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-19",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-20",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-21",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-22",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-23",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-24",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-25",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-26",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-27",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-28",
-            "value": 1.25
-          },
-          {
-            "date": "2026-11-29",
-            "value": 1.25
-          }
-        ]
-      },
-      "metrics": {
-        "momentumUsage": null,
-        "forecastUsage90d": null,
-        "forecastUsage180d": null
-      },
-      "quality": {
-        "index": 52.228333,
-        "source": "code-composite",
-        "general": null
-      },
-      "benchmarks": [
-        {
-          "benchmark": "arc_agi",
-          "score": 91,
-          "rawScore": 0.91,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 71.83333333333334,
-          "rawScore": 0.7183333333333335,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi",
-          "score": 46.99999999999999,
-          "rawScore": 0.4699999999999999,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 65.83333333333333,
-          "rawScore": 0.6583333333333333,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 50.138888888888886,
-          "rawScore": 0.5013888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "arc_agi_2",
-          "score": 27.916666666666668,
-          "rawScore": 0.2791666666666667,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 37,
-          "rawScore": 0.37,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "chess_puzzles",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 19.1428571428571,
-          "rawScore": 0.191428571428571,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "critpt",
-          "score": 14.5714285714286,
-          "rawScore": 0.145714285714286,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 40.14,
-          "rawScore": 0.40140000000000003,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiercode",
-          "score": 31.830000000000002,
-          "rawScore": 0.3183,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 17.073170731707318,
-          "rawScore": 0.17073170731707318,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tier_4_v2",
-          "score": 29.268292682926827,
-          "rawScore": 0.2926829268292683,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 55.78947368421052,
-          "rawScore": 0.5578947368421052,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontiermath_tiers_1_3_v2",
-          "score": 68.77192982456141,
-          "rawScore": 0.6877192982456141,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 97.22,
-          "rawScore": 97.22,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "frontierswe",
-          "score": 11.03,
-          "rawScore": 11.03,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gdp_pdf",
-          "score": 36.6,
-          "rawScore": 0.36600000000000005,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.15151515151516,
-          "rawScore": 0.9015151515151515,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "gpqa_diamond",
-          "score": 90.9090909090909,
-          "rawScore": 0.9090909090909091,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 33,
-          "rawScore": 0.33,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "mystery_game_puzzles",
-          "score": 8,
-          "rawScore": 0.08,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 93.88888888888889,
-          "rawScore": 0.9388888888888889,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "otis_mock_aime_2024_2025",
-          "score": 91.11111111111111,
-          "rawScore": 0.9111111111111111,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 36.79,
-          "rawScore": 0.3679,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "posttrainbench",
-          "score": 34.52,
-          "rawScore": 0.34520000000000006,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 49,
-          "rawScore": 0.49,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "proofbench",
-          "score": 21,
-          "rawScore": 0.21,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 59.0277777777778,
-          "rawScore": 0.590277777777778,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "scicode",
-          "score": 42.0138888888889,
-          "rawScore": 0.420138888888889,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "simpleqa_verified",
-          "score": 41,
-          "rawScore": 0.41,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "epoch",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "surface_evolver_bench",
-          "score": 52.5,
-          "rawScore": 0.525,
-          "releaseDate": "2026-08-20",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "webdev_arena",
-          "score": 1614.45,
-          "rawScore": 1614.45,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        },
-        {
-          "benchmark": "weirdml",
-          "score": 75.4,
-          "rawScore": 0.7540000000000001,
-          "releaseDate": "2026-08-14",
-          "organization": "Z.ai (Zhipu AI)",
-          "source": "external",
-          "matchedVia": "substring"
-        }
-      ],
-      "onEfficiencyFrontier": false,
-      "performanceRank": 63,
-      "valueRank": 21,
-      "valueScore": 88.522598
+      "valueScore": 201.503173
     },
     {
       "matchKey": "googlegemini38flash",
@@ -81743,7 +78773,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 64,
+      "performanceRank": 61,
       "valueRank": 39,
       "valueScore": 31.282996
     },
@@ -82958,7 +79988,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 66,
+      "performanceRank": 63,
       "valueRank": 6,
       "valueScore": 257.88611
     },
@@ -84117,7 +81147,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 65,
+      "performanceRank": 62,
       "valueRank": 5,
       "valueScore": 257.88611
     },
@@ -84512,7 +81542,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 67,
+      "performanceRank": 64,
       "valueRank": null,
       "valueScore": null
     },
@@ -85651,7 +82681,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 68,
+      "performanceRank": 65,
       "valueRank": 7,
       "valueScore": 254.63611
     },
@@ -87011,7 +84041,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 69,
+      "performanceRank": 66,
       "valueRank": 47,
       "valueScore": 16.700463
     },
@@ -88216,7 +85246,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 70,
+      "performanceRank": 67,
       "valueRank": 3,
       "valueScore": 276.979939
     },
@@ -90921,7 +87951,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 71,
+      "performanceRank": 68,
       "valueRank": 25,
       "valueScore": 72.169933
     },
@@ -92797,7 +89827,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 73,
+      "performanceRank": 70,
       "valueRank": 73,
       "valueScore": 6.165914
     },
@@ -94329,7 +91359,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 72,
+      "performanceRank": 69,
       "valueRank": 72,
       "valueScore": 6.165914
     },
@@ -96648,7 +93678,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 74,
+      "performanceRank": 71,
       "valueRank": 59,
       "valueScore": 13.864484
     },
@@ -97134,7 +94164,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 76,
+      "performanceRank": 73,
       "valueRank": 61,
       "valueScore": 13.864484
     },
@@ -98156,7 +95186,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 75,
+      "performanceRank": 72,
       "valueRank": 60,
       "valueScore": 13.864484
     },
@@ -98676,7 +95706,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 77,
+      "performanceRank": 74,
       "valueRank": null,
       "valueScore": null
     },
@@ -99276,7 +96306,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 78,
+      "performanceRank": 75,
       "valueRank": null,
       "valueScore": null
     },
@@ -99691,7 +96721,7 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 79,
+      "performanceRank": 76,
       "valueRank": null,
       "valueScore": null
     },
@@ -101282,9 +98312,3087 @@
         }
       ],
       "onEfficiencyFrontier": false,
-      "performanceRank": 80,
+      "performanceRank": 77,
       "valueRank": 30,
       "valueScore": 52.170572
+    },
+    {
+      "matchKey": "zaiglm53flash",
+      "urlSlug": "z-ai-glm-5-3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "labId": "zhipu",
+      "labLabel": "Z.ai (Zhipu)",
+      "provider": "z-ai",
+      "createdAt": "2026-08-26T13:59:01.000Z",
+      "contextLength": 1048576,
+      "promptUsdPerM": 0.15,
+      "completionUsdPerM": 0.5,
+      "blendedUsdPerM": 0.2375,
+      "links": {
+        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      "series": {
+        "usageTokens": [
+          {
+            "date": "2026-08-26",
+            "value": 360760043126
+          },
+          {
+            "date": "2026-08-27",
+            "value": 1380964831877
+          },
+          {
+            "date": "2026-08-28",
+            "value": 1556774182660
+          },
+          {
+            "date": "2026-08-29",
+            "value": 1322948887485
+          },
+          {
+            "date": "2026-08-30",
+            "value": 1536762258643
+          },
+          {
+            "date": "2026-08-31",
+            "value": 1979092565477
+          },
+          {
+            "date": "2026-09-01",
+            "value": 1872948241668
+          },
+          {
+            "date": "2026-09-02",
+            "value": 1791420461439
+          },
+          {
+            "date": "2026-09-03",
+            "value": 1888512106663
+          },
+          {
+            "date": "2026-09-04",
+            "value": 1922687542042
+          },
+          {
+            "date": "2026-09-05",
+            "value": 1466818656113
+          },
+          {
+            "date": "2026-09-06",
+            "value": 1472192943090
+          },
+          {
+            "date": "2026-09-07",
+            "value": 1821445258438
+          },
+          {
+            "date": "2026-09-08",
+            "value": 1808250248971
+          },
+          {
+            "date": "2026-09-09",
+            "value": 1951528306504
+          },
+          {
+            "date": "2026-09-10",
+            "value": 1821255463174
+          },
+          {
+            "date": "2026-09-11",
+            "value": 1735864603429
+          },
+          {
+            "date": "2026-09-12",
+            "value": 1343229501205
+          },
+          {
+            "date": "2026-09-13",
+            "value": 1408200876929
+          },
+          {
+            "date": "2026-09-14",
+            "value": 1577050969622
+          },
+          {
+            "date": "2026-09-15",
+            "value": 1585636122986
+          },
+          {
+            "date": "2026-09-16",
+            "value": 1798851266835
+          },
+          {
+            "date": "2026-09-17",
+            "value": 1964603439979
+          },
+          {
+            "date": "2026-09-18",
+            "value": 1944494628152
+          },
+          {
+            "date": "2026-09-19",
+            "value": 2685459930903
+          },
+          {
+            "date": "2026-09-20",
+            "value": 2515123497699
+          },
+          {
+            "date": "2026-09-21",
+            "value": 4362717938367
+          },
+          {
+            "date": "2026-09-22",
+            "value": 3153115211486
+          },
+          {
+            "date": "2026-09-23",
+            "value": 2409694696523
+          },
+          {
+            "date": "2026-09-24",
+            "value": 1964153145155
+          },
+          {
+            "date": "2026-09-25",
+            "value": 2126728706421
+          },
+          {
+            "date": "2026-09-26",
+            "value": 1282011293247
+          },
+          {
+            "date": "2026-09-27",
+            "value": 1018265702294
+          },
+          {
+            "date": "2026-09-28",
+            "value": 1317250703656
+          },
+          {
+            "date": "2026-09-29",
+            "value": 1503521835069
+          },
+          {
+            "date": "2026-09-30",
+            "value": 1421695513697
+          },
+          {
+            "date": "2026-10-01",
+            "value": 1479789246190
+          },
+          {
+            "date": "2026-10-02",
+            "value": 1650868242738
+          },
+          {
+            "date": "2026-10-03",
+            "value": 1174693172798
+          },
+          {
+            "date": "2026-10-04",
+            "value": 1185380576794
+          },
+          {
+            "date": "2026-10-05",
+            "value": 1603476115426
+          },
+          {
+            "date": "2026-10-06",
+            "value": 1673194955545
+          },
+          {
+            "date": "2026-10-07",
+            "value": 1724149948224
+          },
+          {
+            "date": "2026-10-08",
+            "value": 1829336671487
+          },
+          {
+            "date": "2026-10-09",
+            "value": 2008077801909
+          },
+          {
+            "date": "2026-10-10",
+            "value": 1604367743946
+          },
+          {
+            "date": "2026-10-11",
+            "value": 1793004227955
+          },
+          {
+            "date": "2026-10-12",
+            "value": 2033311942256
+          },
+          {
+            "date": "2026-10-13",
+            "value": 1874361498272
+          },
+          {
+            "date": "2026-10-14",
+            "value": 1797296946947
+          },
+          {
+            "date": "2026-10-15",
+            "value": 1835073401994
+          },
+          {
+            "date": "2026-10-16",
+            "value": 1737946577166
+          },
+          {
+            "date": "2026-10-17",
+            "value": 1526375287786
+          },
+          {
+            "date": "2026-10-18",
+            "value": 1426914694347
+          },
+          {
+            "date": "2026-10-19",
+            "value": 1742144787145
+          },
+          {
+            "date": "2026-10-20",
+            "value": 1527645990143
+          },
+          {
+            "date": "2026-10-21",
+            "value": 1541090577880
+          },
+          {
+            "date": "2026-10-22",
+            "value": 1913901671523
+          },
+          {
+            "date": "2026-10-23",
+            "value": 2178011369327
+          },
+          {
+            "date": "2026-10-24",
+            "value": 2211131930448
+          },
+          {
+            "date": "2026-10-25",
+            "value": 2121939508169
+          },
+          {
+            "date": "2026-10-26",
+            "value": 2272825293576
+          },
+          {
+            "date": "2026-10-27",
+            "value": 1874714411464
+          },
+          {
+            "date": "2026-10-28",
+            "value": 2430423748498
+          },
+          {
+            "date": "2026-10-29",
+            "value": 2522694994205
+          },
+          {
+            "date": "2026-10-30",
+            "value": 2663747650665
+          },
+          {
+            "date": "2026-10-31",
+            "value": 1832566329594
+          },
+          {
+            "date": "2026-11-01",
+            "value": 1410424532927
+          },
+          {
+            "date": "2026-11-02",
+            "value": 2584995378456
+          },
+          {
+            "date": "2026-11-03",
+            "value": 2966090745606
+          },
+          {
+            "date": "2026-11-04",
+            "value": 1920805906147
+          },
+          {
+            "date": "2026-11-05",
+            "value": 1636271588986
+          },
+          {
+            "date": "2026-11-06",
+            "value": 1707604876414
+          },
+          {
+            "date": "2026-11-07",
+            "value": 1279666599538
+          },
+          {
+            "date": "2026-11-08",
+            "value": 1126842492745
+          },
+          {
+            "date": "2026-11-09",
+            "value": 1506014993791
+          },
+          {
+            "date": "2026-11-10",
+            "value": 2102736410600
+          },
+          {
+            "date": "2026-11-11",
+            "value": 2607497635008
+          },
+          {
+            "date": "2026-11-12",
+            "value": 1639962442698
+          },
+          {
+            "date": "2026-11-13",
+            "value": 1539113649632
+          },
+          {
+            "date": "2026-11-14",
+            "value": 1331706583777
+          },
+          {
+            "date": "2026-11-15",
+            "value": 1175979349708
+          },
+          {
+            "date": "2026-11-16",
+            "value": 1408889717345
+          },
+          {
+            "date": "2026-11-17",
+            "value": 1843862210587
+          },
+          {
+            "date": "2026-11-18",
+            "value": 1924980848950
+          },
+          {
+            "date": "2026-11-19",
+            "value": 1465926102868
+          },
+          {
+            "date": "2026-11-20",
+            "value": 1626416814611
+          },
+          {
+            "date": "2026-11-21",
+            "value": 2180688924329
+          },
+          {
+            "date": "2026-11-22",
+            "value": 1780042519850
+          },
+          {
+            "date": "2026-11-23",
+            "value": 2039232585468
+          },
+          {
+            "date": "2026-11-24",
+            "value": 2175337844774
+          },
+          {
+            "date": "2026-11-25",
+            "value": 1871173267769
+          },
+          {
+            "date": "2026-11-26",
+            "value": 1872678426762
+          },
+          {
+            "date": "2026-11-27",
+            "value": 1278423196247
+          },
+          {
+            "date": "2026-11-28",
+            "value": 1190308112827
+          }
+        ],
+        "promptUsdPerM": [
+          {
+            "date": "2026-08-27",
+            "value": 0.075
+          },
+          {
+            "date": "2026-08-28",
+            "value": 0.075
+          },
+          {
+            "date": "2026-08-29",
+            "value": 0.075
+          },
+          {
+            "date": "2026-08-30",
+            "value": 0.075
+          },
+          {
+            "date": "2026-08-31",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-01",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-02",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-03",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-04",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-05",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-06",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-07",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-08",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-09",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-10",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-11",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-12",
+            "value": 0.075
+          },
+          {
+            "date": "2026-09-13",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-14",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-15",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-16",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-17",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-18",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-19",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-20",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-21",
+            "value": 0.09
+          },
+          {
+            "date": "2026-09-22",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-23",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-24",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-25",
+            "value": 0.045
+          },
+          {
+            "date": "2026-09-26",
+            "value": 0.04
+          },
+          {
+            "date": "2026-09-27",
+            "value": 0.045
+          },
+          {
+            "date": "2026-09-28",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-29",
+            "value": 0.15
+          },
+          {
+            "date": "2026-09-30",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-01",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-02",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-03",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-04",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-05",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-06",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-07",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-08",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-09",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-10",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-11",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-12",
+            "value": 0.0232
+          },
+          {
+            "date": "2026-10-13",
+            "value": 0.0261
+          },
+          {
+            "date": "2026-10-14",
+            "value": 0.036
+          },
+          {
+            "date": "2026-10-15",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-16",
+            "value": 0.0134
+          },
+          {
+            "date": "2026-10-17",
+            "value": 0.0226
+          },
+          {
+            "date": "2026-10-18",
+            "value": 0.048
+          },
+          {
+            "date": "2026-10-19",
+            "value": 0.048
+          },
+          {
+            "date": "2026-10-20",
+            "value": 0.037476
+          },
+          {
+            "date": "2026-10-21",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-22",
+            "value": 0.0052
+          },
+          {
+            "date": "2026-10-23",
+            "value": 0.0052
+          },
+          {
+            "date": "2026-10-24",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-25",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-26",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-27",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-28",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-29",
+            "value": 0.0457
+          },
+          {
+            "date": "2026-10-30",
+            "value": 0.15
+          },
+          {
+            "date": "2026-10-31",
+            "value": 0.0163
+          },
+          {
+            "date": "2026-11-01",
+            "value": 0.0285
+          },
+          {
+            "date": "2026-11-02",
+            "value": 0.0285
+          },
+          {
+            "date": "2026-11-03",
+            "value": 0.0313
+          },
+          {
+            "date": "2026-11-04",
+            "value": 0.0269
+          },
+          {
+            "date": "2026-11-05",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-06",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-07",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-08",
+            "value": 0.0335
+          },
+          {
+            "date": "2026-11-09",
+            "value": 0.0335
+          },
+          {
+            "date": "2026-11-10",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-11",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-12",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-13",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-14",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-15",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-16",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-18",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-19",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-20",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-21",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-22",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-23",
+            "value": 0.0399
+          },
+          {
+            "date": "2026-11-24",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-25",
+            "value": 0.12
+          },
+          {
+            "date": "2026-11-26",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-27",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-28",
+            "value": 0.15
+          },
+          {
+            "date": "2026-11-29",
+            "value": 0.15
+          }
+        ],
+        "completionUsdPerM": [
+          {
+            "date": "2026-08-27",
+            "value": 0.25
+          },
+          {
+            "date": "2026-08-28",
+            "value": 0.25
+          },
+          {
+            "date": "2026-08-29",
+            "value": 0.25
+          },
+          {
+            "date": "2026-08-30",
+            "value": 0.25
+          },
+          {
+            "date": "2026-08-31",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-01",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-02",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-03",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-04",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-05",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-06",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-07",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-08",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-09",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-10",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-11",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-12",
+            "value": 0.25
+          },
+          {
+            "date": "2026-09-13",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-14",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-15",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-16",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-17",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-18",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-19",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-20",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-21",
+            "value": 0.3
+          },
+          {
+            "date": "2026-09-22",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-23",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-24",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-25",
+            "value": 0.14
+          },
+          {
+            "date": "2026-09-26",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-27",
+            "value": 0.14
+          },
+          {
+            "date": "2026-09-28",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-29",
+            "value": 0.5
+          },
+          {
+            "date": "2026-09-30",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-01",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-02",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-03",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-04",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-05",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-06",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-07",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-08",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-09",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-10",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-11",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-12",
+            "value": 1.2
+          },
+          {
+            "date": "2026-10-13",
+            "value": 0.9
+          },
+          {
+            "date": "2026-10-14",
+            "value": 0.9
+          },
+          {
+            "date": "2026-10-15",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-16",
+            "value": 0.8192
+          },
+          {
+            "date": "2026-10-17",
+            "value": 0.3966
+          },
+          {
+            "date": "2026-10-18",
+            "value": 0.2
+          },
+          {
+            "date": "2026-10-19",
+            "value": 0.16
+          },
+          {
+            "date": "2026-10-20",
+            "value": 0.16
+          },
+          {
+            "date": "2026-10-21",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-22",
+            "value": 0.1985
+          },
+          {
+            "date": "2026-10-23",
+            "value": 0.1985
+          },
+          {
+            "date": "2026-10-24",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-25",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-26",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-27",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-28",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-29",
+            "value": 0.0742
+          },
+          {
+            "date": "2026-10-30",
+            "value": 0.5
+          },
+          {
+            "date": "2026-10-31",
+            "value": 0.1479
+          },
+          {
+            "date": "2026-11-01",
+            "value": 0.0923
+          },
+          {
+            "date": "2026-11-02",
+            "value": 0.0923
+          },
+          {
+            "date": "2026-11-03",
+            "value": 0.0846
+          },
+          {
+            "date": "2026-11-04",
+            "value": 0.0996
+          },
+          {
+            "date": "2026-11-05",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-06",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-07",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-08",
+            "value": 0.083
+          },
+          {
+            "date": "2026-11-09",
+            "value": 0.083
+          },
+          {
+            "date": "2026-11-10",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-11",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-12",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-13",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-14",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-15",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-16",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-18",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-19",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-20",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-21",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-22",
+            "value": 0.0784
+          },
+          {
+            "date": "2026-11-23",
+            "value": 0.074
+          },
+          {
+            "date": "2026-11-24",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-25",
+            "value": 0.38
+          },
+          {
+            "date": "2026-11-26",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-27",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-28",
+            "value": 0.5
+          },
+          {
+            "date": "2026-11-29",
+            "value": 0.5
+          }
+        ]
+      },
+      "metrics": {
+        "momentumUsage": -0.3638669161739759,
+        "forecastUsage90d": {
+          "center": 2015373406639.1392,
+          "low": 1506052423317.3948,
+          "high": 2696937971947.5107
+        },
+        "forecastUsage180d": {
+          "center": 2226589409001.737,
+          "low": 1663890356056.6553,
+          "high": 2979583587483.63
+        }
+      },
+      "quality": {
+        "index": 46.672778,
+        "source": "code-composite",
+        "general": null
+      },
+      "benchmarks": [
+        {
+          "benchmark": "arc_agi",
+          "score": 91,
+          "rawScore": 0.91,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 71.83333333333334,
+          "rawScore": 0.7183333333333335,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 46.99999999999999,
+          "rawScore": 0.4699999999999999,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 65.83333333333333,
+          "rawScore": 0.6583333333333333,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 50.138888888888886,
+          "rawScore": 0.5013888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 27.916666666666668,
+          "rawScore": 0.2791666666666667,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 37,
+          "rawScore": 0.37,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 19.1428571428571,
+          "rawScore": 0.191428571428571,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 15.4285714285714,
+          "rawScore": 0.154285714285714,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 14.5714285714286,
+          "rawScore": 0.145714285714286,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 40.14,
+          "rawScore": 0.40140000000000003,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 31.830000000000002,
+          "rawScore": 0.3183,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 17.073170731707318,
+          "rawScore": 0.17073170731707318,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 29.268292682926827,
+          "rawScore": 0.2926829268292683,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 55.78947368421052,
+          "rawScore": 0.5578947368421052,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 68.77192982456141,
+          "rawScore": 0.6877192982456141,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 97.22,
+          "rawScore": 97.22,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 11.03,
+          "rawScore": 11.03,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gdp_pdf",
+          "score": 36.6,
+          "rawScore": 0.36600000000000005,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.15151515151516,
+          "rawScore": 0.9015151515151515,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.9090909090909,
+          "rawScore": 0.9090909090909091,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 33,
+          "rawScore": 0.33,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 8,
+          "rawScore": 0.08,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 93.88888888888889,
+          "rawScore": 0.9388888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 91.11111111111111,
+          "rawScore": 0.9111111111111111,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 36.79,
+          "rawScore": 0.3679,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 34.52,
+          "rawScore": 0.34520000000000006,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 49,
+          "rawScore": 0.49,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 59.0277777777778,
+          "rawScore": 0.590277777777778,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 42.0138888888889,
+          "rawScore": 0.420138888888889,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 51.6203703703704,
+          "rawScore": 0.516203703703704,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 41,
+          "rawScore": 0.41,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "surface_evolver_bench",
+          "score": 52.5,
+          "rawScore": 0.525,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "webdev_arena",
+          "score": 1614.45,
+          "rawScore": 1614.45,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "weirdml",
+          "score": 75.4,
+          "rawScore": 0.7540000000000001,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        }
+      ],
+      "onEfficiencyFrontier": false,
+      "performanceRank": 78,
+      "valueRank": 10,
+      "valueScore": 196.51696
+    },
+    {
+      "matchKey": "zaiglm53flashx",
+      "urlSlug": "z-ai-glm-5-3-flashx",
+      "name": "Z.ai: GLM 5.3 FlashX",
+      "labId": "zhipu",
+      "labLabel": "Z.ai (Zhipu)",
+      "provider": "z-ai",
+      "createdAt": "2026-09-18T15:07:00.000Z",
+      "contextLength": 1048576,
+      "promptUsdPerM": 0.37,
+      "completionUsdPerM": 1.25,
+      "blendedUsdPerM": 0.59,
+      "links": {
+        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flashx"
+      },
+      "series": {
+        "usageTokens": [
+          {
+            "date": "2026-09-22",
+            "value": 70380284716
+          },
+          {
+            "date": "2026-09-23",
+            "value": 57518748188
+          },
+          {
+            "date": "2026-09-29",
+            "value": 58622008450
+          }
+        ],
+        "promptUsdPerM": [
+          {
+            "date": "2026-09-19",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-20",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-21",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-22",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-23",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-24",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-25",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-26",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-27",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-28",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-29",
+            "value": 0.37
+          },
+          {
+            "date": "2026-09-30",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-01",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-02",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-03",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-04",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-05",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-06",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-07",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-08",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-09",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-10",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-11",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-12",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-13",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-14",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-15",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-16",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-17",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-18",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-19",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-20",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-21",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-22",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-23",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-24",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-25",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-26",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-27",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-28",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-29",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-30",
+            "value": 0.37
+          },
+          {
+            "date": "2026-10-31",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-01",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-02",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-03",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-04",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-05",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-06",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-07",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-08",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-09",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-10",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-11",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-12",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-13",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-14",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-15",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-16",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-18",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-19",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-20",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-21",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-22",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-23",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-24",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-25",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-26",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-27",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-28",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-29",
+            "value": 0.37
+          }
+        ],
+        "completionUsdPerM": [
+          {
+            "date": "2026-09-19",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-20",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-21",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-22",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-23",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-24",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-25",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-26",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-27",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-28",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-29",
+            "value": 1.25
+          },
+          {
+            "date": "2026-09-30",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-01",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-02",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-03",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-04",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-05",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-06",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-07",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-08",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-09",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-10",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-11",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-12",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-13",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-14",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-15",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-16",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-17",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-18",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-19",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-20",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-21",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-22",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-23",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-24",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-25",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-26",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-27",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-28",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-29",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-30",
+            "value": 1.25
+          },
+          {
+            "date": "2026-10-31",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-01",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-02",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-03",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-04",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-05",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-06",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-07",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-08",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-09",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-10",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-11",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-12",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-13",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-14",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-15",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-16",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-17",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-18",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-19",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-20",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-21",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-22",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-23",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-24",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-25",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-26",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-27",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-28",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-29",
+            "value": 1.25
+          }
+        ]
+      },
+      "metrics": {
+        "momentumUsage": null,
+        "forecastUsage90d": null,
+        "forecastUsage180d": null
+      },
+      "quality": {
+        "index": 46.672778,
+        "source": "code-composite",
+        "general": null
+      },
+      "benchmarks": [
+        {
+          "benchmark": "arc_agi",
+          "score": 91,
+          "rawScore": 0.91,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 71.83333333333334,
+          "rawScore": 0.7183333333333335,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 46.99999999999999,
+          "rawScore": 0.4699999999999999,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 65.83333333333333,
+          "rawScore": 0.6583333333333333,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 50.138888888888886,
+          "rawScore": 0.5013888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 27.916666666666668,
+          "rawScore": 0.2791666666666667,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 37,
+          "rawScore": 0.37,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 19.1428571428571,
+          "rawScore": 0.191428571428571,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 15.4285714285714,
+          "rawScore": 0.154285714285714,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 14.5714285714286,
+          "rawScore": 0.145714285714286,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 40.14,
+          "rawScore": 0.40140000000000003,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 31.830000000000002,
+          "rawScore": 0.3183,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 17.073170731707318,
+          "rawScore": 0.17073170731707318,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 29.268292682926827,
+          "rawScore": 0.2926829268292683,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 55.78947368421052,
+          "rawScore": 0.5578947368421052,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 68.77192982456141,
+          "rawScore": 0.6877192982456141,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 97.22,
+          "rawScore": 97.22,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 11.03,
+          "rawScore": 11.03,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gdp_pdf",
+          "score": 36.6,
+          "rawScore": 0.36600000000000005,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.15151515151516,
+          "rawScore": 0.9015151515151515,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.9090909090909,
+          "rawScore": 0.9090909090909091,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 33,
+          "rawScore": 0.33,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 8,
+          "rawScore": 0.08,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 93.88888888888889,
+          "rawScore": 0.9388888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 91.11111111111111,
+          "rawScore": 0.9111111111111111,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 36.79,
+          "rawScore": 0.3679,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 34.52,
+          "rawScore": 0.34520000000000006,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 49,
+          "rawScore": 0.49,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 59.0277777777778,
+          "rawScore": 0.590277777777778,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 42.0138888888889,
+          "rawScore": 0.420138888888889,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 51.6203703703704,
+          "rawScore": 0.516203703703704,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 41,
+          "rawScore": 0.41,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "surface_evolver_bench",
+          "score": 52.5,
+          "rawScore": 0.525,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "webdev_arena",
+          "score": 1614.45,
+          "rawScore": 1614.45,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "weirdml",
+          "score": 75.4,
+          "rawScore": 0.7540000000000001,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        }
+      ],
+      "onEfficiencyFrontier": false,
+      "performanceRank": 79,
+      "valueRank": 21,
+      "valueScore": 79.106403
+    },
+    {
+      "matchKey": "zaiglm53flashxlegal",
+      "urlSlug": "z-ai-glm-5-3-flashx-legal",
+      "name": "Z.ai: GLM 5.3 FlashX Legal",
+      "labId": "zhipu",
+      "labLabel": "Z.ai (Zhipu)",
+      "provider": "z-ai",
+      "createdAt": "2026-11-02T13:29:14.000Z",
+      "contextLength": 1048576,
+      "promptUsdPerM": 0.37,
+      "completionUsdPerM": 1.25,
+      "blendedUsdPerM": 0.59,
+      "links": {
+        "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal"
+      },
+      "series": {
+        "usageTokens": [],
+        "promptUsdPerM": [
+          {
+            "date": "2026-11-02",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-03",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-04",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-05",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-06",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-07",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-08",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-09",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-10",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-11",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-12",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-13",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-14",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-15",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-16",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-18",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-19",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-20",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-21",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-22",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-23",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-24",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-25",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-26",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-27",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-28",
+            "value": 0.37
+          },
+          {
+            "date": "2026-11-29",
+            "value": 0.37
+          }
+        ],
+        "completionUsdPerM": [
+          {
+            "date": "2026-11-02",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-03",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-04",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-05",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-06",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-07",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-08",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-09",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-10",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-11",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-12",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-13",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-14",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-15",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-16",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-17",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-18",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-19",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-20",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-21",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-22",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-23",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-24",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-25",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-26",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-27",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-28",
+            "value": 1.25
+          },
+          {
+            "date": "2026-11-29",
+            "value": 1.25
+          }
+        ]
+      },
+      "metrics": {
+        "momentumUsage": null,
+        "forecastUsage90d": null,
+        "forecastUsage180d": null
+      },
+      "quality": {
+        "index": 46.672778,
+        "source": "code-composite",
+        "general": null
+      },
+      "benchmarks": [
+        {
+          "benchmark": "arc_agi",
+          "score": 91,
+          "rawScore": 0.91,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 71.83333333333334,
+          "rawScore": 0.7183333333333335,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 46.99999999999999,
+          "rawScore": 0.4699999999999999,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 65.83333333333333,
+          "rawScore": 0.6583333333333333,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 50.138888888888886,
+          "rawScore": 0.5013888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 27.916666666666668,
+          "rawScore": 0.2791666666666667,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 37,
+          "rawScore": 0.37,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "chess_puzzles",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 19.1428571428571,
+          "rawScore": 0.191428571428571,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 15.4285714285714,
+          "rawScore": 0.154285714285714,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "critpt",
+          "score": 14.5714285714286,
+          "rawScore": 0.145714285714286,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 40.14,
+          "rawScore": 0.40140000000000003,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiercode",
+          "score": 31.830000000000002,
+          "rawScore": 0.3183,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 17.073170731707318,
+          "rawScore": 0.17073170731707318,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 29.268292682926827,
+          "rawScore": 0.2926829268292683,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 55.78947368421052,
+          "rawScore": 0.5578947368421052,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 68.77192982456141,
+          "rawScore": 0.6877192982456141,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 97.22,
+          "rawScore": 97.22,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontierswe",
+          "score": 11.03,
+          "rawScore": 11.03,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gdp_pdf",
+          "score": 36.6,
+          "rawScore": 0.36600000000000005,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.15151515151516,
+          "rawScore": 0.9015151515151515,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 90.9090909090909,
+          "rawScore": 0.9090909090909091,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 33,
+          "rawScore": 0.33,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 8,
+          "rawScore": 0.08,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 93.88888888888889,
+          "rawScore": 0.9388888888888889,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 91.11111111111111,
+          "rawScore": 0.9111111111111111,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 36.79,
+          "rawScore": 0.3679,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 34.52,
+          "rawScore": 0.34520000000000006,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 49,
+          "rawScore": 0.49,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "proofbench",
+          "score": 21,
+          "rawScore": 0.21,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 59.0277777777778,
+          "rawScore": 0.590277777777778,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 42.0138888888889,
+          "rawScore": 0.420138888888889,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "scicode",
+          "score": 51.6203703703704,
+          "rawScore": 0.516203703703704,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 41,
+          "rawScore": 0.41,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "surface_evolver_bench",
+          "score": 52.5,
+          "rawScore": 0.525,
+          "releaseDate": "2026-08-20",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "webdev_arena",
+          "score": 1614.45,
+          "rawScore": 1614.45,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "weirdml",
+          "score": 75.4,
+          "rawScore": 0.7540000000000001,
+          "releaseDate": "2026-08-14",
+          "organization": "Z.ai (Zhipu AI)",
+          "source": "external",
+          "matchedVia": "substring"
+        }
+      ],
+      "onEfficiencyFrontier": false,
+      "performanceRank": 80,
+      "valueRank": 22,
+      "valueScore": 79.106403
     },
     {
       "matchKey": "moonshotaikimik27code",
@@ -151701,6 +151809,78 @@
       "quality": null,
       "benchmarks": [
         {
+          "benchmark": "arc_agi",
+          "score": 98.5,
+          "rawScore": 0.985,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 98.5,
+          "rawScore": 0.985,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 95.5,
+          "rawScore": 0.9550000000000001,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 87,
+          "rawScore": 0.87,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 92.5,
+          "rawScore": 0.925,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 90,
+          "rawScore": 0.9,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 89.16666666666667,
+          "rawScore": 0.8916666666666667,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 65.83333333333333,
+          "rawScore": 0.6583333333333333,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "chess_puzzles",
           "score": 60,
           "rawScore": 0.6,
@@ -151740,6 +151920,42 @@
           "benchmark": "cursorbench",
           "score": 23.9,
           "rawScore": 0.239,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 99.20000000000002,
+          "rawScore": 0.9920000000000001,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 98.93,
+          "rawScore": 0.9893000000000001,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 98.67,
+          "rawScore": 0.9867,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.6,
+          "rawScore": 0.976,
           "releaseDate": "2026-11-12",
           "organization": "Google DeepMind",
           "source": "external",
@@ -151818,6 +152034,42 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "lmca",
+          "score": 59.39,
+          "rawScore": 59.39,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 58.32,
+          "rawScore": 58.32,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 58.04,
+          "rawScore": 58.04,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 53.23,
+          "rawScore": 53.23,
+          "releaseDate": "2026-11-12",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "mystery_game_puzzles",
           "score": 65,
           "rawScore": 0.65,
@@ -151846,8 +152098,8 @@
         },
         {
           "benchmark": "spireclimb",
-          "score": 7.666666666666668,
-          "rawScore": 0.07666666666666667,
+          "score": 13.5,
+          "rawScore": 0.135,
           "releaseDate": "2026-11-12",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -151855,8 +152107,8 @@
         },
         {
           "benchmark": "spireclimb_sts1_a20_heart",
-          "score": 10,
-          "rawScore": 0.1,
+          "score": 15,
+          "rawScore": 0.15,
           "releaseDate": "2026-11-12",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -151864,8 +152116,8 @@
         },
         {
           "benchmark": "spireclimb_sts2_a10",
-          "score": 5.333333333333334,
-          "rawScore": 0.05333333333333334,
+          "score": 12,
+          "rawScore": 0.12,
           "releaseDate": "2026-11-12",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -152062,6 +152314,60 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "arc_agi",
+          "score": 98.5,
+          "rawScore": 0.985,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 98.5,
+          "rawScore": 0.985,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi",
+          "score": 96.5,
+          "rawScore": 0.965,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 93.75,
+          "rawScore": 0.9375,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 93.75,
+          "rawScore": 0.9375,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "arc_agi_2",
+          "score": 90.83333333333333,
+          "rawScore": 0.9083333333333333,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "chess_puzzles",
           "score": 83,
           "rawScore": 0.83,
@@ -152107,9 +152413,54 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "dtbench",
+          "score": 99.19,
+          "rawScore": 0.9919,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 99.19,
+          "rawScore": 0.9919,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 98.93,
+          "rawScore": 0.9893000000000001,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 98.67,
+          "rawScore": 0.9867,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "ebr_bench",
           "score": 98.0952380952381,
           "rawScore": 0.980952380952381,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_erdos",
+          "score": 7.352941176470589,
+          "rawScore": 0.07352941176470588,
           "releaseDate": "2026-11-18",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -152161,6 +152512,51 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "lmca",
+          "score": 66.54,
+          "rawScore": 66.54,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 66.46,
+          "rawScore": 66.46,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 65.5,
+          "rawScore": 65.5,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 62.92,
+          "rawScore": 62.92,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mirrorcode",
+          "score": 61.111111111111114,
+          "rawScore": 0.6111111111111112,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "mystery_game_puzzles",
           "score": 85,
           "rawScore": 0.85,
@@ -152179,9 +152575,45 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "posttrainbench",
+          "score": 40.61,
+          "rawScore": 0.4061,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "simpleqa_verified",
           "score": 75.2,
           "rawScore": 0.752,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 51.16666666666667,
+          "rawScore": 0.5116666666666667,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 51.66666666666667,
+          "rawScore": 0.5166666666666667,
+          "releaseDate": "2026-11-18",
+          "organization": "Google DeepMind",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 50.66666666666667,
+          "rawScore": 0.5066666666666667,
           "releaseDate": "2026-11-18",
           "organization": "Google DeepMind",
           "source": "epoch",
@@ -185255,8 +185687,8 @@
         },
         {
           "benchmark": "arc_agi_2",
-          "score": 83.89999999999999,
-          "rawScore": 0.839,
+          "score": 82.5,
+          "rawScore": 0.8250000000000001,
           "releaseDate": "2026-07-09",
           "organization": "OpenAI",
           "source": "external",
@@ -186549,8 +186981,8 @@
         },
         {
           "benchmark": "arc_agi_2",
-          "score": 83.89999999999999,
-          "rawScore": 0.839,
+          "score": 82.5,
+          "rawScore": 0.8250000000000001,
           "releaseDate": "2026-07-09",
           "organization": "OpenAI",
           "source": "external",
@@ -187410,6 +187842,15 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "chess_puzzles",
+          "score": 66,
+          "rawScore": 0.66,
+          "releaseDate": "2026-10-26",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "critpt",
           "score": 28.000000000000004,
           "rawScore": 0.28,
@@ -187933,6 +188374,15 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "chess_puzzles",
+          "score": 66,
+          "rawScore": 0.66,
+          "releaseDate": "2026-10-26",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "critpt",
           "score": 28.000000000000004,
           "rawScore": 0.28,
@@ -188404,6 +188854,51 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "dtbench",
+          "score": 97.33000000000001,
+          "rawScore": 0.9733,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.6,
+          "rawScore": 0.976,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.6,
+          "rawScore": 0.976,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 96.8,
+          "rawScore": 0.968,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 96.27,
+          "rawScore": 0.9627,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "ebr_bench",
           "score": 92.38095238095238,
           "rawScore": 0.9238095238095237,
@@ -188467,6 +188962,51 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "lmca",
+          "score": 62.09,
+          "rawScore": 62.09,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 61.65,
+          "rawScore": 61.65,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 61.55,
+          "rawScore": 61.55,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 60.17,
+          "rawScore": 60.17,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 60.27,
+          "rawScore": 60.27,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "mirrorcode",
           "score": 67.77777777777779,
           "rawScore": 0.6777777777777778,
@@ -188491,6 +189031,15 @@
           "releaseDate": "2026-11-17",
           "organization": "OpenAI",
           "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 43.49,
+          "rawScore": 0.4349,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
           "matchedVia": "substring"
         },
         {
@@ -188769,6 +189318,51 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "dtbench",
+          "score": 97.33000000000001,
+          "rawScore": 0.9733,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.6,
+          "rawScore": 0.976,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.6,
+          "rawScore": 0.976,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 96.8,
+          "rawScore": 0.968,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 96.27,
+          "rawScore": 0.9627,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "ebr_bench",
           "score": 92.38095238095238,
           "rawScore": 0.9238095238095237,
@@ -188832,6 +189426,51 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "lmca",
+          "score": 62.09,
+          "rawScore": 62.09,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 61.65,
+          "rawScore": 61.65,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 61.55,
+          "rawScore": 61.55,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 60.17,
+          "rawScore": 60.17,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 60.27,
+          "rawScore": 60.27,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "mirrorcode",
           "score": 67.77777777777779,
           "rawScore": 0.6777777777777778,
@@ -188856,6 +189495,15 @@
           "releaseDate": "2026-11-17",
           "organization": "OpenAI",
           "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 43.49,
+          "rawScore": 0.4349,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
           "matchedVia": "substring"
         },
         {
@@ -189187,12 +189835,138 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "chess_puzzles",
+          "score": 78,
+          "rawScore": 0.78,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.33000000000001,
+          "rawScore": 0.9733,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 95.1219512195122,
+          "rawScore": 0.9512195121951219,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 92.63157894736842,
+          "rawScore": 0.9263157894736842,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "furniture_assembly",
+          "score": 90.83333333333333,
+          "rawScore": 0.9083333333333333,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "gdp_pdf",
           "score": 48.8,
           "rawScore": 0.488,
           "releaseDate": "2026-11-17",
           "organization": "OpenAI",
           "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 96.21212121212122,
+          "rawScore": 0.9621212121212122,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 57.04,
+          "rawScore": 57.04,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mirrorcode",
+          "score": 70,
+          "rawScore": 0.7,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 93,
+          "rawScore": 0.93,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 100,
+          "rawScore": 1,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 70.8,
+          "rawScore": 0.708,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 19.833333333333332,
+          "rawScore": 0.19833333333333333,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 18.333333333333332,
+          "rawScore": 0.18333333333333332,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 21.333333333333336,
+          "rawScore": 0.21333333333333335,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
           "matchedVia": "substring"
         }
       ],
@@ -189426,12 +190200,138 @@
           "matchedVia": "substring"
         },
         {
+          "benchmark": "chess_puzzles",
+          "score": 78,
+          "rawScore": 0.78,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "dtbench",
+          "score": 97.33000000000001,
+          "rawScore": 0.9733,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 95.1219512195122,
+          "rawScore": 0.9512195121951219,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 92.63157894736842,
+          "rawScore": 0.9263157894736842,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "furniture_assembly",
+          "score": 90.83333333333333,
+          "rawScore": 0.9083333333333333,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
           "benchmark": "gdp_pdf",
           "score": 48.8,
           "rawScore": 0.488,
           "releaseDate": "2026-11-17",
           "organization": "OpenAI",
           "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 96.21212121212122,
+          "rawScore": 0.9621212121212122,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "lmca",
+          "score": 57.04,
+          "rawScore": 57.04,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mirrorcode",
+          "score": 70,
+          "rawScore": 0.7,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 93,
+          "rawScore": 0.93,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 100,
+          "rawScore": 1,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 70.8,
+          "rawScore": 0.708,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 19.833333333333332,
+          "rawScore": 0.19833333333333333,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 18.333333333333332,
+          "rawScore": 0.18333333333333332,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 21.333333333333336,
+          "rawScore": 0.21333333333333335,
+          "releaseDate": "2026-11-17",
+          "organization": "OpenAI",
+          "source": "epoch",
           "matchedVia": "substring"
         }
       ],
@@ -229539,7 +230439,134 @@
         }
       },
       "quality": null,
-      "benchmarks": [],
+      "benchmarks": [
+        {
+          "benchmark": "chess_puzzles",
+          "score": 36,
+          "rawScore": 0.36,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "ebr_bench",
+          "score": 40,
+          "rawScore": 0.39999999999999997,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tier_4_v2",
+          "score": 53.65853658536586,
+          "rawScore": 0.5365853658536586,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "frontiermath_tiers_1_3_v2",
+          "score": 78.59649122807018,
+          "rawScore": 0.7859649122807018,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "furniture_assembly",
+          "score": 34.166666666666664,
+          "rawScore": 0.3416666666666667,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "gpqa_diamond",
+          "score": 94.00252525252525,
+          "rawScore": 0.9400252525252525,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mirrorcode",
+          "score": 47.77777777777778,
+          "rawScore": 0.4777777777777778,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "mystery_game_puzzles",
+          "score": 36,
+          "rawScore": 0.36,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "otis_mock_aime_2024_2025",
+          "score": 100,
+          "rawScore": 1,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "posttrainbench",
+          "score": 36.72,
+          "rawScore": 0.36719999999999997,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "external",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "simpleqa_verified",
+          "score": 54.1,
+          "rawScore": 0.541,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb",
+          "score": 0,
+          "rawScore": 0,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts1_a20_heart",
+          "score": 0,
+          "rawScore": 0,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        },
+        {
+          "benchmark": "spireclimb_sts2_a10",
+          "score": 0,
+          "rawScore": 0,
+          "releaseDate": "2026-11-16",
+          "organization": "Alibaba",
+          "source": "epoch",
+          "matchedVia": "substring"
+        }
+      ],
       "onEfficiencyFrontier": false,
       "performanceRank": null,
       "valueRank": null,
