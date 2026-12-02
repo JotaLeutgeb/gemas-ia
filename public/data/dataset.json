@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-30T19:16:27.126Z",
+  "generatedAt": "2026-12-02T02:35:56.166Z",
   "schemaVersion": 3,
   "sources": {
     "openrouter": {
-      "lastSnapshot": "2026-11-30",
+      "lastSnapshot": "2026-12-02",
       "modelsInSnapshot": 469,
       "ok": true,
       "errors": [],
-      "fetchedAt": "2026-11-30T19:16:25.590Z"
+      "fetchedAt": "2026-12-02T02:35:54.661Z"
     },
     "openrouterUsage": {
-      "lastSnapshot": "2026-11-29",
+      "lastSnapshot": "2026-12-01",
       "modelsInSnapshot": 50,
       "ok": true,
       "errors": [],
-      "fetchedAt": "2026-11-30T19:16:26.200Z"
+      "fetchedAt": "2026-12-02T02:35:55.635Z"
     },
     "benchmarks": {
       "lastSnapshot": "2026-11-30",
@@ -88,6 +88,24 @@
     ],
     "bajas": [
       {
+        "urlSlug": "google-gemini-2-5-pro",
+        "name": "Google: Gemini 2.5 Pro",
+        "labLabel": "Google DeepMind",
+        "source": "openrouter",
+        "lastSeen": "2026-11-30",
+        "qualityIndex": 47.659164,
+        "promptUsdPerM": 1.25
+      },
+      {
+        "urlSlug": "google-gemini-2-5-flash",
+        "name": "Google: Gemini 2.5 Flash",
+        "labLabel": "Google DeepMind",
+        "source": "openrouter",
+        "lastSeen": "2026-11-30",
+        "qualityIndex": null,
+        "promptUsdPerM": 0.3
+      },
+      {
         "urlSlug": "moonshotai-kimi-k2",
         "name": "MoonshotAI: Kimi K2 0711",
         "labLabel": "Moonshot AI (Kimi)",
@@ -104,18 +122,69 @@
         "lastSeen": "2026-11-27",
         "qualityIndex": null,
         "promptUsdPerM": 0.45
-      },
-      {
-        "urlSlug": "moonshotai-kimi-k2-thinking",
-        "name": "MoonshotAI: Kimi K2 Thinking",
-        "labLabel": "Moonshot AI (Kimi)",
-        "source": "openrouter",
-        "lastSeen": "2026-11-23",
-        "qualityIndex": null,
-        "promptUsdPerM": 0.6
       }
     ],
     "priceDrops": [
+      {
+        "urlSlug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 0.15,
+        "newPrice": 0.02,
+        "pctChange": -0.8666666666666667,
+        "wentFree": false
+      },
+      {
+        "urlSlug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 0.6,
+        "newPrice": 0.2,
+        "pctChange": -0.6666666666666666,
+        "wentFree": false
+      },
+      {
+        "urlSlug": "openai-gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 0.05,
+        "newPrice": 0.03,
+        "pctChange": -0.4000000000000001,
+        "wentFree": false
+      },
+      {
+        "urlSlug": "qwen-qwen3-6-27b",
+        "name": "Qwen: Qwen3.6 27B",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 3.2,
+        "newPrice": 2,
+        "pctChange": -0.37500000000000006,
+        "wentFree": false
+      },
+      {
+        "urlSlug": "openai-gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 0.25,
+        "newPrice": 0.187,
+        "pctChange": -0.252,
+        "wentFree": false
+      },
+      {
+        "urlSlug": "qwen-qwen3-6-27b",
+        "name": "Qwen: Qwen3.6 27B",
+        "field": "price",
+        "date": "2026-12-02",
+        "oldPrice": 0.32,
+        "newPrice": 0.25,
+        "pctChange": -0.21875000000000003,
+        "wentFree": false
+      },
       {
         "urlSlug": "z-ai-glm-5-3-flash",
         "name": "Z.ai: GLM 5.3 Flash",
@@ -554,66 +623,6 @@
         "oldPrice": 0.15,
         "newPrice": 0.09,
         "pctChange": -0.4,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "openai-gpt-oss-120b",
-        "name": "OpenAI: gpt-oss-120b",
-        "field": "price",
-        "date": "2026-11-20",
-        "oldPrice": 0.6,
-        "newPrice": 0.36,
-        "pctChange": -0.4,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "deepseek-deepseek-v4-flash-0731",
-        "name": "DeepSeek: DeepSeek V4 Flash 0731",
-        "field": "price",
-        "date": "2026-11-20",
-        "oldPrice": 0.062,
-        "newPrice": 0.0443,
-        "pctChange": -0.28548387096774197,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "z-ai-glm-5-2",
-        "name": "Z.ai: GLM 5.2",
-        "field": "price",
-        "date": "2026-11-19",
-        "oldPrice": 6.8,
-        "newPrice": 2.42,
-        "pctChange": -0.6441176470588236,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "qwen-qwen3-5-27b",
-        "name": "Qwen: Qwen3.5-27B",
-        "field": "price",
-        "date": "2026-11-19",
-        "oldPrice": 0.3,
-        "newPrice": 0.195,
-        "pctChange": -0.35,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "qwen-qwen3-5-27b",
-        "name": "Qwen: Qwen3.5-27B",
-        "field": "price",
-        "date": "2026-11-19",
-        "oldPrice": 2.4,
-        "newPrice": 1.56,
-        "pctChange": -0.35,
-        "wentFree": false
-      },
-      {
-        "urlSlug": "deepseek-deepseek-v4-1-flash",
-        "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "field": "price",
-        "date": "2026-11-18",
-        "oldPrice": 0.3,
-        "newPrice": 0.0507,
-        "pctChange": -0.831,
         "wentFree": false
       }
     ]
@@ -1441,6 +1450,10 @@
           {
             "date": "2026-11-30",
             "value": 1.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.75
           }
         ],
         "completionUsdPerM": [
@@ -1846,6 +1859,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 14
+          },
+          {
+            "date": "2026-12-02",
             "value": 14
           }
         ]
@@ -2371,6 +2388,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -2776,6 +2797,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 25
+          },
+          {
+            "date": "2026-12-02",
             "value": 25
           }
         ]
@@ -3274,7 +3299,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 3,
-      "valueRank": 68,
+      "valueRank": 67,
       "valueScore": 7.557366
     },
     {
@@ -4305,6 +4330,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -4710,6 +4739,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 25
+          },
+          {
+            "date": "2026-12-02",
             "value": 25
           }
         ]
@@ -5172,7 +5205,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 4,
-      "valueRank": 69,
+      "valueRank": 68,
       "valueScore": 7.532708
     },
     {
@@ -5613,6 +5646,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -6018,6 +6055,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 12
+          },
+          {
+            "date": "2026-12-02",
             "value": 12
           }
         ]
@@ -7279,6 +7320,10 @@
           {
             "date": "2026-11-30",
             "value": 1.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.5
           }
         ],
         "completionUsdPerM": [
@@ -7684,6 +7729,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 9
+          },
+          {
+            "date": "2026-12-02",
             "value": 9
           }
         ]
@@ -9190,6 +9239,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -9595,6 +9648,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 12
+          },
+          {
+            "date": "2026-12-02",
             "value": 12
           }
         ]
@@ -11217,6 +11274,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -11622,6 +11683,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 25
+          },
+          {
+            "date": "2026-12-02",
             "value": 25
           }
         ]
@@ -13007,6 +13072,10 @@
           {
             "date": "2026-11-30",
             "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2.5
           }
         ],
         "completionUsdPerM": [
@@ -13412,6 +13481,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 15
+          },
+          {
+            "date": "2026-12-02",
             "value": 15
           }
         ]
@@ -13909,7 +13982,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 11,
-      "valueRank": 64,
+      "valueRank": 62,
       "valueScore": 12.681498
     },
     {
@@ -14333,6 +14406,10 @@
           {
             "date": "2026-11-30",
             "value": 30
+          },
+          {
+            "date": "2026-12-02",
+            "value": 30
           }
         ],
         "completionUsdPerM": [
@@ -14738,6 +14815,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 180
+          },
+          {
+            "date": "2026-12-02",
             "value": 180
           }
         ]
@@ -15321,8 +15402,8 @@
       "createdAt": "2026-06-16T17:45:30.000Z",
       "contextLength": 1048576,
       "promptUsdPerM": 0.007,
-      "completionUsdPerM": 6.8,
-      "blendedUsdPerM": 1.70525,
+      "completionUsdPerM": 5.8,
+      "blendedUsdPerM": 1.45525,
       "links": {
         "openrouter": "https://openrouter.ai/z-ai/glm-5.2"
       },
@@ -15995,6 +16076,14 @@
           {
             "date": "2026-11-29",
             "value": 120881786355
+          },
+          {
+            "date": "2026-11-30",
+            "value": 150149531227
+          },
+          {
+            "date": "2026-12-01",
+            "value": 158461954628
           }
         ],
         "promptUsdPerM": [
@@ -16400,6 +16489,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.007
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.007
           }
         ],
@@ -16807,20 +16900,24 @@
           {
             "date": "2026-11-30",
             "value": 6.8
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5.8
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.051200138922237064,
+        "momentumUsage": 0.07060726049781699,
         "forecastUsage90d": {
-          "center": 57593767275.88187,
-          "low": 38192286130.933334,
-          "high": 86851099137.05446
+          "center": 57698764307.62897,
+          "low": 38332303435.15517,
+          "high": 86849656928.62862
         },
         "forecastUsage180d": {
-          "center": 26594253410.448536,
-          "low": 17635507863.638844,
-          "high": 40103994731.97941
+          "center": 26869267802.75609,
+          "low": 17850658308.803837,
+          "high": 40444309658.885796
         }
       },
       "quality": {
@@ -17070,7 +17167,7 @@
       "onEfficiencyFrontier": true,
       "performanceRank": 12,
       "valueRank": 34,
-      "valueScore": 41.746597
+      "valueScore": 48.918319
     },
     {
       "matchKey": "googlegemini3flashpreview",
@@ -18480,6 +18577,14 @@
           {
             "date": "2026-11-29",
             "value": 90048450125
+          },
+          {
+            "date": "2026-11-30",
+            "value": 105996170732
+          },
+          {
+            "date": "2026-12-01",
+            "value": 100192396842
           }
         ],
         "promptUsdPerM": [
@@ -18885,6 +18990,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.5
           }
         ],
@@ -19292,20 +19401,24 @@
           {
             "date": "2026-11-30",
             "value": 3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.022310401378758817,
+        "momentumUsage": 0.02371575808113199,
         "forecastUsage90d": {
-          "center": 147702212240.50232,
-          "low": 98576425608.43158,
-          "high": 221309946735.09848
+          "center": 146792140651.08606,
+          "low": 98034715928.82047,
+          "high": 219799000311.00638
         },
         "forecastUsage180d": {
-          "center": 162727827073.3942,
-          "low": 108604517810.48834,
-          "high": 243823611005.16925
+          "center": 161350253789.19495,
+          "low": 107757310610.14256,
+          "high": 241597570043.5419
         }
       },
       "quality": {
@@ -20249,6 +20362,10 @@
           {
             "date": "2026-11-30",
             "value": 1.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.75
           }
         ],
         "completionUsdPerM": [
@@ -20654,6 +20771,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 14
+          },
+          {
+            "date": "2026-12-02",
             "value": 14
           }
         ]
@@ -21223,7 +21344,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 14,
-      "valueRank": 52,
+      "valueRank": 51,
       "valueScore": 14.747923
     },
     {
@@ -22120,6 +22241,10 @@
           {
             "date": "2026-11-30",
             "value": 1.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.75
           }
         ],
         "completionUsdPerM": [
@@ -22525,6 +22650,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 14
+          },
+          {
+            "date": "2026-12-02",
             "value": 14
           }
         ]
@@ -23076,7 +23205,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 17,
-      "valueRank": 54,
+      "valueRank": 53,
       "valueScore": 14.618704
     },
     {
@@ -23500,6 +23629,10 @@
           {
             "date": "2026-11-30",
             "value": 1.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.75
           }
         ],
         "completionUsdPerM": [
@@ -23905,6 +24038,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 14
+          },
+          {
+            "date": "2026-12-02",
             "value": 14
           }
         ]
@@ -24448,7 +24585,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 15,
-      "valueRank": 53,
+      "valueRank": 52,
       "valueScore": 14.618704
     },
     {
@@ -24872,6 +25009,10 @@
           {
             "date": "2026-11-30",
             "value": 21
+          },
+          {
+            "date": "2026-12-02",
+            "value": 21
           }
         ],
         "completionUsdPerM": [
@@ -25277,6 +25418,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 168
+          },
+          {
+            "date": "2026-12-02",
             "value": 168
           }
         ]
@@ -26782,6 +26927,10 @@
           {
             "date": "2026-11-30",
             "value": 0.65
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.65
           }
         ],
         "completionUsdPerM": [
@@ -27188,6 +27337,10 @@
           {
             "date": "2026-11-30",
             "value": 3.41
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3.41
           }
         ]
       },
@@ -27423,7 +27576,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 18,
-      "valueRank": 29,
+      "valueRank": 30,
       "valueScore": 52.48574
     },
     {
@@ -28368,6 +28521,10 @@
           {
             "date": "2026-11-30",
             "value": 0.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.75
           }
         ],
         "completionUsdPerM": [
@@ -28773,6 +28930,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 4.5
           }
         ]
@@ -29552,9 +29713,9 @@
       "provider": "deepseek",
       "createdAt": "2026-04-24T03:17:59.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.73698,
-      "completionUsdPerM": 1.5063,
-      "blendedUsdPerM": 0.92931,
+      "promptUsdPerM": 0.75386,
+      "completionUsdPerM": 1.5099,
+      "blendedUsdPerM": 0.94287,
       "links": {
         "openrouter": "https://openrouter.ai/deepseek/deepseek-v4-pro"
       },
@@ -30435,6 +30596,14 @@
           {
             "date": "2026-11-29",
             "value": 148828684174
+          },
+          {
+            "date": "2026-11-30",
+            "value": 210495856048
+          },
+          {
+            "date": "2026-12-01",
+            "value": 241214533071
           }
         ],
         "promptUsdPerM": [
@@ -30841,6 +31010,10 @@
           {
             "date": "2026-11-30",
             "value": 0.73698
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.75386
           }
         ],
         "completionUsdPerM": [
@@ -31247,20 +31420,24 @@
           {
             "date": "2026-11-30",
             "value": 1.5063
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.5099
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.21584684752472783,
+        "momentumUsage": -0.039328451618771514,
         "forecastUsage90d": {
-          "center": 370102632448.75616,
-          "low": 209994765479.6952,
-          "high": 652282728250.879
+          "center": 365002790720.02185,
+          "low": 207473352729.48172,
+          "high": 642140474816.1312
         },
         "forecastUsage180d": {
-          "center": 446144680551.02625,
-          "low": 253140721919.34,
-          "high": 786302079234.0175
+          "center": 436997663008.22455,
+          "low": 248396375546.64648,
+          "high": 768799291271.414
         }
       },
       "quality": {
@@ -31474,7 +31651,7 @@
       "onEfficiencyFrontier": true,
       "performanceRank": 20,
       "valueRank": 23,
-      "valueScore": 75.434072
+      "valueScore": 74.349207
     },
     {
       "matchKey": "qwenqwen37flash",
@@ -32174,6 +32351,10 @@
           {
             "date": "2026-11-30",
             "value": 0.03
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.03
           }
         ],
         "completionUsdPerM": [
@@ -32579,6 +32760,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.13
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.13
           }
         ]
@@ -33466,6 +33651,10 @@
           {
             "date": "2026-11-30",
             "value": 1.475
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.475
           }
         ],
         "completionUsdPerM": [
@@ -33871,6 +34060,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4.425
+          },
+          {
+            "date": "2026-12-02",
             "value": 4.425
           }
         ]
@@ -34566,6 +34759,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.3
           }
         ],
         "completionUsdPerM": [
@@ -34971,6 +35168,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.5
           }
         ]
@@ -35549,7 +35750,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 23,
-      "valueRank": 20,
+      "valueRank": 19,
       "valueScore": 81.141078
     },
     {
@@ -36374,6 +36575,10 @@
           {
             "date": "2026-11-30",
             "value": 0.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.2
           }
         ],
         "completionUsdPerM": [
@@ -36779,6 +36984,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.25
           }
         ]
@@ -37546,7 +37755,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 24,
-      "valueRank": 12,
+      "valueRank": 11,
       "valueScore": 148.706182
     },
     {
@@ -37558,9 +37767,9 @@
       "provider": "deepseek",
       "createdAt": "2026-08-12T15:42:44.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.0999,
-      "completionUsdPerM": 5,
-      "blendedUsdPerM": 1.324925,
+      "promptUsdPerM": 0.111,
+      "completionUsdPerM": 4.3,
+      "blendedUsdPerM": 1.15825,
       "links": {
         "openrouter": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
       },
@@ -37970,6 +38179,10 @@
           {
             "date": "2026-11-30",
             "value": 0.0999
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.111
           }
         ],
         "completionUsdPerM": [
@@ -38376,6 +38589,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 4.3
           }
         ]
       },
@@ -38783,8 +39000,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 25,
-      "valueRank": 32,
-      "valueScore": 50.492985
+      "valueRank": 29,
+      "valueScore": 57.759049
     },
     {
       "matchKey": "zaiglm51",
@@ -39604,6 +39821,10 @@
           {
             "date": "2026-11-30",
             "value": 1.4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.4
           }
         ],
         "completionUsdPerM": [
@@ -40009,6 +40230,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4.4
+          },
+          {
+            "date": "2026-12-02",
             "value": 4.4
           }
         ]
@@ -40615,6 +40840,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -41020,6 +41249,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 25
+          },
+          {
+            "date": "2026-12-02",
             "value": 25
           }
         ]
@@ -42603,6 +42836,10 @@
           {
             "date": "2026-11-30",
             "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.25
           }
         ],
         "completionUsdPerM": [
@@ -43008,6 +43245,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ]
@@ -43416,7 +43657,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 31,
-      "valueRank": 19,
+      "valueRank": 18,
       "valueScore": 94.662807
     },
     {
@@ -43937,6 +44178,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -44342,6 +44587,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -45146,6 +45395,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -45551,6 +45804,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -46022,6 +46279,14 @@
           {
             "date": "2026-11-29",
             "value": 243348338527
+          },
+          {
+            "date": "2026-11-30",
+            "value": 215547734717
+          },
+          {
+            "date": "2026-12-01",
+            "value": 224008292111
           }
         ],
         "promptUsdPerM": [
@@ -46107,6 +46372,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 8
+          },
+          {
+            "date": "2026-12-02",
             "value": 8
           }
         ],
@@ -46194,20 +46463,24 @@
           {
             "date": "2026-11-30",
             "value": 40
+          },
+          {
+            "date": "2026-12-02",
+            "value": 40
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.6026298663960509,
+        "momentumUsage": 0.6585121040770896,
         "forecastUsage90d": {
-          "center": 128738810725.55844,
-          "low": 93458177305.61201,
-          "high": 177337947998.2212
+          "center": 548896446260.4542,
+          "low": 389338184719.7294,
+          "high": 773844746140.7919
         },
         "forecastUsage180d": {
-          "center": 139359513755.4322,
-          "low": 101168296276.58939,
-          "high": 191967985909.87622
+          "center": 2068026565349.3406,
+          "low": 1466873605013.7146,
+          "high": 2915543548109.999
         }
       },
       "quality": {
@@ -47807,6 +48080,10 @@
           {
             "date": "2026-11-30",
             "value": 0.32
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.32
           }
         ],
         "completionUsdPerM": [
@@ -48213,6 +48490,10 @@
           {
             "date": "2026-11-30",
             "value": 1.28
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.28
           }
         ]
       },
@@ -48475,7 +48756,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 33,
-      "valueRank": 17,
+      "valueRank": 16,
       "valueScore": 114.073848
     },
     {
@@ -48899,6 +49180,10 @@
           {
             "date": "2026-11-30",
             "value": 3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3
           }
         ],
         "completionUsdPerM": [
@@ -49304,6 +49589,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 15
+          },
+          {
+            "date": "2026-12-02",
             "value": 15
           }
         ]
@@ -49739,7 +50028,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 34,
-      "valueRank": 65,
+      "valueRank": 63,
       "valueScore": 10.509695
     },
     {
@@ -49751,9 +50040,9 @@
       "provider": "google",
       "createdAt": "2026-11-10T16:07:51.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 2,
-      "completionUsdPerM": 10,
-      "blendedUsdPerM": 4,
+      "promptUsdPerM": 4,
+      "completionUsdPerM": 20,
+      "blendedUsdPerM": 8,
       "links": {
         "openrouter": "https://openrouter.ai/google/gemini-4-carbon"
       },
@@ -49834,6 +50123,14 @@
           {
             "date": "2026-11-29",
             "value": 140793449295
+          },
+          {
+            "date": "2026-11-30",
+            "value": 117544832885
+          },
+          {
+            "date": "2026-12-01",
+            "value": 108919413197
           }
         ],
         "promptUsdPerM": [
@@ -49916,6 +50213,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 4
           }
         ],
         "completionUsdPerM": [
@@ -49998,20 +50299,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 20
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.3777483869762103,
+        "momentumUsage": -0.20210256155328638,
         "forecastUsage90d": {
-          "center": 320755977391.61957,
-          "low": 190846651823.33752,
-          "high": 539094587458.05475
+          "center": 76317241813.96204,
+          "low": 45913556981.01638,
+          "high": 126854066229.26003
         },
         "forecastUsage180d": {
-          "center": 515811211842.29083,
-          "low": 306902597898.746,
-          "high": 866923929884.7257
+          "center": 35178672084.36198,
+          "low": 21163998159.14667,
+          "high": 58473779874.348946
         }
       },
       "quality": {
@@ -50302,8 +50607,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 35,
-      "valueRank": 51,
-      "valueScore": 15.717014
+      "valueRank": 65,
+      "valueScore": 7.858507
     },
     {
       "matchKey": "anthropicclaudeopus55",
@@ -50593,6 +50898,14 @@
           {
             "date": "2026-11-29",
             "value": 706854916224
+          },
+          {
+            "date": "2026-11-30",
+            "value": 1175556635219
+          },
+          {
+            "date": "2026-12-01",
+            "value": 1452102922023
           }
         ],
         "promptUsdPerM": [
@@ -50870,6 +51183,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4
+          },
+          {
+            "date": "2026-12-02",
             "value": 4
           }
         ],
@@ -51149,20 +51466,24 @@
           {
             "date": "2026-11-30",
             "value": 20
+          },
+          {
+            "date": "2026-12-02",
+            "value": 20
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.13039806725399844,
+        "momentumUsage": -0.0032271999161986864,
         "forecastUsage90d": {
-          "center": 5917912380552.782,
-          "low": 3929805436890.794,
-          "high": 8911811922070.258
+          "center": 6059324148405.839,
+          "low": 4046662638450.1143,
+          "high": 9073009641722.018
         },
         "forecastUsage180d": {
-          "center": 26632949935512.07,
-          "low": 17685681153535.316,
-          "high": 40106683825728.85
+          "center": 27094261231473.777,
+          "low": 18094647514551.29,
+          "high": 40569952583436.5
         }
       },
       "quality": {
@@ -52245,7 +52566,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 36,
-      "valueRank": 67,
+      "valueRank": 66,
       "valueScore": 7.672044
     },
     {
@@ -52669,6 +52990,10 @@
           {
             "date": "2026-11-30",
             "value": 3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3
           }
         ],
         "completionUsdPerM": [
@@ -53075,6 +53400,10 @@
           {
             "date": "2026-11-30",
             "value": 15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 15
           }
         ]
       },
@@ -53365,7 +53694,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 37,
-      "valueRank": 66,
+      "valueRank": 64,
       "valueScore": 10.054461
     },
     {
@@ -54190,6 +54519,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -54595,6 +54928,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -55880,6 +56217,10 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ],
         "completionUsdPerM": [
@@ -56241,6 +56582,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 50
+          },
+          {
+            "date": "2026-12-02",
             "value": 50
           }
         ]
@@ -57738,6 +58083,10 @@
           {
             "date": "2026-11-30",
             "value": 15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 15
           }
         ],
         "completionUsdPerM": [
@@ -58143,6 +58492,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 75
+          },
+          {
+            "date": "2026-12-02",
             "value": 75
           }
         ]
@@ -58786,6 +59139,10 @@
           {
             "date": "2026-11-30",
             "value": 0.6
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.6
           }
         ],
         "completionUsdPerM": [
@@ -59191,6 +59548,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 3
+          },
+          {
+            "date": "2026-12-02",
             "value": 3
           }
         ]
@@ -60301,9 +60662,9 @@
       "provider": "google",
       "createdAt": "2026-10-13T16:04:37.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 2,
-      "completionUsdPerM": 10,
-      "blendedUsdPerM": 4,
+      "promptUsdPerM": 4,
+      "completionUsdPerM": 20,
+      "blendedUsdPerM": 8,
       "links": {
         "openrouter": "https://openrouter.ai/google/gemini-4-argon"
       },
@@ -60496,6 +60857,10 @@
           {
             "date": "2026-11-29",
             "value": 89240406433
+          },
+          {
+            "date": "2026-11-30",
+            "value": 88529856899
           }
         ],
         "promptUsdPerM": [
@@ -60690,6 +61055,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 4
           }
         ],
         "completionUsdPerM": [
@@ -60884,20 +61253,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 20
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.2957561883921249,
+        "momentumUsage": -0.34016208969025974,
         "forecastUsage90d": {
-          "center": 32453489921.437275,
-          "low": 25332427644.76003,
-          "high": 41576315655.58579
+          "center": 31353495492.672245,
+          "low": 24534941253.840664,
+          "high": 40067007678.493416
         },
         "forecastUsage180d": {
-          "center": 10935694848.337885,
-          "low": 8536145085.207086,
-          "high": 14009769119.694214
+          "center": 10391448350.498766,
+          "low": 8131583761.733773,
+          "high": 13279356394.16695
         }
       },
       "quality": {
@@ -61260,8 +61633,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 44,
-      "valueRank": 55,
-      "valueScore": 14.37381
+      "valueRank": 69,
+      "valueScore": 7.186905
     },
     {
       "matchKey": "anthropicclaudesonnet55",
@@ -61527,6 +61900,14 @@
           {
             "date": "2026-11-29",
             "value": 296991279478
+          },
+          {
+            "date": "2026-11-30",
+            "value": 473965744343
+          },
+          {
+            "date": "2026-12-01",
+            "value": 505602763948
           }
         ],
         "promptUsdPerM": [
@@ -61780,6 +62161,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ],
@@ -62035,20 +62420,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.11523362105037478,
+        "momentumUsage": 0.03702551442849901,
         "forecastUsage90d": {
-          "center": 1032458748132.5083,
-          "low": 724120240497.8154,
-          "high": 1472091245319.3083
+          "center": 1100854481735.125,
+          "low": 776089011490.1371,
+          "high": 1561522675896.9666
         },
         "forecastUsage180d": {
-          "center": 2486883788010.9634,
-          "low": 1744188704799.9495,
-          "high": 3545826754898.6924
+          "center": 2733223153913.681,
+          "low": 1926889058360.7656,
+          "high": 3876979204731.7593
         }
       },
       "quality": {
@@ -62927,7 +63316,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 45,
-      "valueRank": 56,
+      "valueRank": 54,
       "valueScore": 14.224147
     },
     {
@@ -63520,6 +63909,10 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ],
         "completionUsdPerM": [
@@ -63869,6 +64262,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 50
+          },
+          {
+            "date": "2026-12-02",
             "value": 50
           }
         ]
@@ -64785,6 +65182,10 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ],
         "completionUsdPerM": [
@@ -65134,6 +65535,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 50
+          },
+          {
+            "date": "2026-12-02",
             "value": 50
           }
         ]
@@ -66494,6 +66899,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -66899,6 +67308,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 25
+          },
+          {
+            "date": "2026-12-02",
             "value": 25
           }
         ]
@@ -67456,7 +67869,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 49,
-      "valueRank": 74,
+      "valueRank": 72,
       "valueScore": 5.561931
     },
     {
@@ -68527,6 +68940,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -68804,6 +69221,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -69199,7 +69620,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 51,
-      "valueRank": 58,
+      "valueRank": 56,
       "valueScore": 13.886667
     },
     {
@@ -69495,6 +69916,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -69772,6 +70197,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -70159,7 +70588,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 50,
-      "valueRank": 57,
+      "valueRank": 55,
       "valueScore": 13.886667
     },
     {
@@ -70422,6 +70851,14 @@
           {
             "date": "2026-11-29",
             "value": 255901516607
+          },
+          {
+            "date": "2026-11-30",
+            "value": 358934326756
+          },
+          {
+            "date": "2026-12-01",
+            "value": 391373101110
           }
         ],
         "promptUsdPerM": [
@@ -70671,6 +71108,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ],
@@ -70922,20 +71363,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.5728398307089284,
+        "momentumUsage": -0.24953195913936257,
         "forecastUsage90d": {
-          "center": 987264718016.1146,
-          "low": 636739780914.8486,
-          "high": 1530753461074.8376
+          "center": 931837988372.5352,
+          "low": 604551614461.3947,
+          "high": 1436307530743.7163
         },
         "forecastUsage180d": {
-          "center": 2166944548161.386,
-          "low": 1397578351248.6313,
-          "high": 3359846459134.934
+          "center": 1942900286804.0693,
+          "low": 1260501846652.903,
+          "high": 2994729071192.544
         }
       },
       "quality": {
@@ -71325,7 +71770,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 53,
-      "valueRank": 63,
+      "valueRank": 61,
       "valueScore": 13.599445
     },
     {
@@ -71593,6 +72038,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -71842,6 +72291,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -72238,7 +72691,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 52,
-      "valueRank": 62,
+      "valueRank": 60,
       "valueScore": 13.599445
     },
     {
@@ -72669,6 +73122,14 @@
           {
             "date": "2026-11-29",
             "value": 525664876139
+          },
+          {
+            "date": "2026-11-30",
+            "value": 661720119357
+          },
+          {
+            "date": "2026-12-01",
+            "value": 689177723294
           }
         ],
         "promptUsdPerM": [
@@ -73074,6 +73535,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.0699
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.0699
           }
         ],
@@ -73481,20 +73946,24 @@
           {
             "date": "2026-11-30",
             "value": 1.4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.4
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.11047592121315589,
+        "momentumUsage": 0.025551043347272047,
         "forecastUsage90d": {
-          "center": 2109040745411.1985,
-          "low": 1414687694773.2583,
-          "high": 3144194214905.887
+          "center": 2104873288739.877,
+          "low": 1416733009015.8948,
+          "high": 3127259359001.0146
         },
         "forecastUsage180d": {
-          "center": 5803241303727.637,
-          "low": 3892657873038.2725,
-          "high": 8651571940743.051
+          "center": 5712526312006.83,
+          "low": 3844946218086.607,
+          "high": 8487233634599.386
         }
       },
       "quality": {
@@ -73960,6 +74429,10 @@
           {
             "date": "2026-11-30",
             "value": 1.68
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.68
           }
         ],
         "completionUsdPerM": [
@@ -74233,6 +74706,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 5.28
+          },
+          {
+            "date": "2026-12-02",
             "value": 5.28
           }
         ]
@@ -74837,6 +75314,10 @@
           {
             "date": "2026-11-30",
             "value": 0.325
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.325
           }
         ],
         "completionUsdPerM": [
@@ -75242,6 +75723,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.95
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.95
           }
         ]
@@ -76475,6 +76960,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -76756,6 +77245,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 6
+          },
+          {
+            "date": "2026-12-02",
             "value": 6
           }
         ]
@@ -77100,9 +77593,9 @@
       "provider": "deepseek",
       "createdAt": "2026-10-17T08:27:04.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.15,
-      "completionUsdPerM": 0.6,
-      "blendedUsdPerM": 0.2625,
+      "promptUsdPerM": 0.02,
+      "completionUsdPerM": 0.2,
+      "blendedUsdPerM": 0.065,
       "links": {
         "openrouter": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
       },
@@ -77288,6 +77781,10 @@
           {
             "date": "2026-11-30",
             "value": 0.15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.02
           }
         ],
         "completionUsdPerM": [
@@ -77470,6 +77967,10 @@
           {
             "date": "2026-11-30",
             "value": 0.6
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.2
           }
         ]
       },
@@ -77829,8 +78330,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 60,
-      "valueRank": 10,
-      "valueScore": 201.503173
+      "valueRank": 2,
+      "valueScore": 813.762815
     },
     {
       "matchKey": "googlegemini38flash",
@@ -78204,6 +78705,14 @@
           {
             "date": "2026-11-29",
             "value": 190068254056
+          },
+          {
+            "date": "2026-11-30",
+            "value": 259717625488
+          },
+          {
+            "date": "2026-12-01",
+            "value": 266913567685
           }
         ],
         "promptUsdPerM": [
@@ -78561,6 +79070,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.825
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.825
           }
         ],
@@ -78920,20 +79433,24 @@
           {
             "date": "2026-11-30",
             "value": 4.125
+          },
+          {
+            "date": "2026-12-02",
+            "value": 4.125
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.09150152054934696,
+        "momentumUsage": -0.035433829012251894,
         "forecastUsage90d": {
-          "center": 148750032947.86047,
-          "low": 111803367344.9539,
-          "high": 197906134917.39548
+          "center": 154700754755.3808,
+          "low": 116444403915.2767,
+          "high": 205525750634.58862
         },
         "forecastUsage180d": {
-          "center": 104183051796.37543,
-          "low": 78305972646.01184,
-          "high": 138611499414.9051
+          "center": 111448832954.05554,
+          "low": 83888362024.53535,
+          "high": 148063951507.22067
         }
       },
       "quality": {
@@ -79537,6 +80054,14 @@
           {
             "date": "2026-11-29",
             "value": 730932208837
+          },
+          {
+            "date": "2026-11-30",
+            "value": 1135785388384
+          },
+          {
+            "date": "2026-12-01",
+            "value": 1118492311987
           }
         ],
         "promptUsdPerM": [
@@ -79814,6 +80339,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.1
           }
         ],
@@ -80093,20 +80622,24 @@
           {
             "date": "2026-11-30",
             "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.1613388667637083,
+        "momentumUsage": -0.14744630843829135,
         "forecastUsage90d": {
-          "center": 2976258631529.2344,
-          "low": 1992463750685.501,
-          "high": 4445810087488.249
+          "center": 2877721229004.289,
+          "low": 1936118046419.1335,
+          "high": 4277259585064.1704
         },
         "forecastUsage180d": {
-          "center": 6766314938042.766,
-          "low": 4529726380951.312,
-          "high": 10107236947756.996
+          "center": 6323171032988.152,
+          "low": 4254201353547.7275,
+          "high": 9398354377156.516
         }
       },
       "quality": {
@@ -80708,6 +81241,14 @@
           {
             "date": "2026-11-29",
             "value": 60557507210
+          },
+          {
+            "date": "2026-11-30",
+            "value": 96297688853
+          },
+          {
+            "date": "2026-12-01",
+            "value": 104732882393
           }
         ],
         "promptUsdPerM": [
@@ -80985,6 +81526,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.1
           }
         ],
@@ -81264,20 +81809,24 @@
           {
             "date": "2026-11-30",
             "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.1266806367113511,
+        "momentumUsage": -0.03873100705942146,
         "forecastUsage90d": {
-          "center": 131395591616.46962,
-          "low": 98891858837.03102,
-          "high": 174582637026.7103
+          "center": 139806235917.43246,
+          "low": 105639333952.31682,
+          "high": 185023729988.90076
         },
         "forecastUsage180d": {
-          "center": 199536984353.815,
-          "low": 150176905075.18506,
-          "high": 265120712835.84845
+          "center": 219975050626.66718,
+          "low": 166215889311.63507,
+          "high": 291121523330.90796
         }
       },
       "quality": {
@@ -82266,6 +82815,14 @@
           {
             "date": "2026-11-29",
             "value": 338993766544
+          },
+          {
+            "date": "2026-11-30",
+            "value": 488453860254
+          },
+          {
+            "date": "2026-12-01",
+            "value": 495229477768
           }
         ],
         "promptUsdPerM": [
@@ -82483,6 +83040,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.1
           }
         ],
@@ -82702,20 +83263,24 @@
           {
             "date": "2026-11-30",
             "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.007965212753697479,
+        "momentumUsage": 0.002137664680478178,
         "forecastUsage90d": {
-          "center": 979808769326.261,
-          "low": 778646352603.2664,
-          "high": 1232941272040.8535
+          "center": 1028036415582.5001,
+          "low": 820313203115.8129,
+          "high": 1288360186998.607
         },
         "forecastUsage180d": {
-          "center": 2107873563120.9087,
-          "low": 1675110606329.3696,
-          "high": 2652440347112.4595
+          "center": 2260984885494.3535,
+          "low": 1804134294761.732,
+          "high": 2833521133807.3105
         }
       },
       "quality": {
@@ -83763,6 +84328,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -84168,6 +84737,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 6
+          },
+          {
+            "date": "2026-12-02",
             "value": 6
           }
         ]
@@ -84897,6 +85470,14 @@
           {
             "date": "2026-11-29",
             "value": 19931125540949
+          },
+          {
+            "date": "2026-11-30",
+            "value": 20406315868702
+          },
+          {
+            "date": "2026-12-01",
+            "value": 18407717838525
           }
         ],
         "promptUsdPerM": [
@@ -85226,6 +85807,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.051
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.051
           }
         ],
@@ -85557,20 +86142,24 @@
           {
             "date": "2026-11-30",
             "value": 0.567
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.567
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.5226301536996969,
+        "momentumUsage": 0.43341156785700297,
         "forecastUsage90d": {
-          "center": 252821373542946,
-          "low": 200169819023917.88,
-          "high": 319322099764222.4
+          "center": 266449660412552.66,
+          "low": 211519562416314.16,
+          "high": 335644706914772.2
         },
         "forecastUsage180d": {
-          "center": 3375716936959111.5,
-          "low": 2672703810116346,
-          "high": 4263646721847771
+          "center": 3546430759547370,
+          "low": 2815314086862603,
+          "high": 4467413135519733
         }
       },
       "quality": {
@@ -87672,6 +88261,10 @@
           {
             "date": "2026-11-30",
             "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.25
           }
         ],
         "completionUsdPerM": [
@@ -88077,6 +88670,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ]
@@ -88496,9 +89093,9 @@
       "provider": "openai",
       "createdAt": "2026-07-09T09:54:10.000Z",
       "contextLength": 1050000,
-      "promptUsdPerM": 4,
-      "completionUsdPerM": 20,
-      "blendedUsdPerM": 8,
+      "promptUsdPerM": 5,
+      "completionUsdPerM": 30,
+      "blendedUsdPerM": 11.25,
       "links": {
         "openrouter": "https://openrouter.ai/openai/gpt-5.6-sol"
       },
@@ -89325,6 +89922,10 @@
           {
             "date": "2026-11-30",
             "value": 4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -89731,6 +90332,10 @@
           {
             "date": "2026-11-30",
             "value": 20
+          },
+          {
+            "date": "2026-12-02",
+            "value": 30
           }
         ]
       },
@@ -90368,8 +90973,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 70,
-      "valueRank": 73,
-      "valueScore": 6.165914
+      "valueRank": 74,
+      "valueScore": 4.38465
     },
     {
       "matchKey": "openaigpt56solpro",
@@ -90380,9 +90985,9 @@
       "provider": "openai",
       "createdAt": "2026-07-09T09:54:14.000Z",
       "contextLength": 1050000,
-      "promptUsdPerM": 4,
-      "completionUsdPerM": 20,
-      "blendedUsdPerM": 8,
+      "promptUsdPerM": 5,
+      "completionUsdPerM": 30,
+      "blendedUsdPerM": 11.25,
       "links": {
         "openrouter": "https://openrouter.ai/openai/gpt-5.6-sol-pro"
       },
@@ -90801,6 +91406,10 @@
           {
             "date": "2026-11-30",
             "value": 4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -91207,6 +91816,10 @@
           {
             "date": "2026-11-30",
             "value": 20
+          },
+          {
+            "date": "2026-12-02",
+            "value": 30
           }
         ]
       },
@@ -91908,8 +92521,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 69,
-      "valueRank": 72,
-      "valueScore": 6.165914
+      "valueRank": 73,
+      "valueScore": 4.38465
     },
     {
       "matchKey": "googlegemini25pro",
@@ -94235,7 +94848,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 71,
-      "valueRank": 59,
+      "valueRank": 57,
       "valueScore": 13.864484
     },
     {
@@ -94721,7 +95334,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 73,
-      "valueRank": 61,
+      "valueRank": 59,
       "valueScore": 13.864484
     },
     {
@@ -95145,6 +95758,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -95551,6 +96168,10 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ]
       },
@@ -95751,7 +96372,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 72,
-      "valueRank": 60,
+      "valueRank": 58,
       "valueScore": 13.864484
     },
     {
@@ -98355,6 +98976,10 @@
           {
             "date": "2026-11-30",
             "value": 0.6
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.6
           }
         ],
         "completionUsdPerM": [
@@ -98761,6 +99386,10 @@
           {
             "date": "2026-11-30",
             "value": 1.8
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.8
           }
         ]
       },
@@ -98885,7 +99514,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 77,
-      "valueRank": 30,
+      "valueRank": 31,
       "valueScore": 52.170572
     },
     {
@@ -98897,9 +99526,9 @@
       "provider": "z-ai",
       "createdAt": "2026-08-26T13:59:01.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.0356,
-      "completionUsdPerM": 0.0815,
-      "blendedUsdPerM": 0.047075,
+      "promptUsdPerM": 0.15,
+      "completionUsdPerM": 0.5,
+      "blendedUsdPerM": 0.2375,
       "links": {
         "openrouter": "https://openrouter.ai/z-ai/glm-5.3-flash"
       },
@@ -99288,6 +99917,14 @@
           {
             "date": "2026-11-29",
             "value": 1551000645928
+          },
+          {
+            "date": "2026-11-30",
+            "value": 1619030518998
+          },
+          {
+            "date": "2026-12-01",
+            "value": 1716294113271
           }
         ],
         "promptUsdPerM": [
@@ -99674,6 +100311,10 @@
           {
             "date": "2026-11-30",
             "value": 0.0356
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.15
           }
         ],
         "completionUsdPerM": [
@@ -100060,20 +100701,24 @@
           {
             "date": "2026-11-30",
             "value": 0.0815
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.3129740013787561,
+        "momentumUsage": -0.18560442295598034,
         "forecastUsage90d": {
-          "center": 1985237926458.3472,
-          "low": 1485142263564.3606,
-          "high": 2653732050685.6895
+          "center": 1957070480542.7017,
+          "low": 1468119783327.6912,
+          "high": 2608864010489.762
         },
         "forecastUsage180d": {
-          "center": 2172618121949.4692,
-          "low": 1625320044761.2363,
-          "high": 2904209247303.449
+          "center": 2121653297080.216,
+          "low": 1591583547845.5193,
+          "high": 2828260394564.1333
         }
       },
       "quality": {
@@ -100416,10 +101061,10 @@
           "matchedVia": "substring"
         }
       ],
-      "onEfficiencyFrontier": true,
+      "onEfficiencyFrontier": false,
       "performanceRank": 78,
-      "valueRank": 2,
-      "valueScore": 991.45572
+      "valueRank": 9,
+      "valueScore": 196.51696
     },
     {
       "matchKey": "zaiglm53flashx",
@@ -100743,6 +101388,10 @@
           {
             "date": "2026-11-30",
             "value": 0.37
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.37
           }
         ],
         "completionUsdPerM": [
@@ -101036,6 +101685,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.25
           }
         ]
@@ -101387,7 +102040,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 79,
-      "valueRank": 21,
+      "valueRank": 20,
       "valueScore": 79.106403
     },
     {
@@ -101523,6 +102176,10 @@
           {
             "date": "2026-11-30",
             "value": 0.37
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.37
           }
         ],
         "completionUsdPerM": [
@@ -101640,6 +102297,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.25
           }
         ]
@@ -101991,7 +102652,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 80,
-      "valueRank": 22,
+      "valueRank": 21,
       "valueScore": 79.106403
     },
     {
@@ -102580,6 +103241,10 @@
           {
             "date": "2026-11-30",
             "value": 0.63
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.63
           }
         ],
         "completionUsdPerM": [
@@ -102986,6 +103651,10 @@
           {
             "date": "2026-11-30",
             "value": 3.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3.5
           }
         ]
       },
@@ -103167,9 +103836,9 @@
       "provider": "minimax",
       "createdAt": "2026-10-19T03:12:49.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.075,
-      "completionUsdPerM": 0.3,
-      "blendedUsdPerM": 0.13125,
+      "promptUsdPerM": 0.15,
+      "completionUsdPerM": 0.6,
+      "blendedUsdPerM": 0.2625,
       "links": {
         "openrouter": "https://openrouter.ai/minimax/minimax-m3.1-flash"
       },
@@ -103342,6 +104011,14 @@
           {
             "date": "2026-11-29",
             "value": 626923950194
+          },
+          {
+            "date": "2026-11-30",
+            "value": 716678948998
+          },
+          {
+            "date": "2026-12-01",
+            "value": 849784056779
           }
         ],
         "promptUsdPerM": [
@@ -103500,6 +104177,10 @@
           {
             "date": "2026-11-30",
             "value": 0.075
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.15
           }
         ],
         "completionUsdPerM": [
@@ -103658,20 +104339,24 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.6
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.030004402965422228,
+        "momentumUsage": 0.1400145897469201,
         "forecastUsage90d": {
-          "center": 246372233415.8113,
-          "low": 150303777810.5887,
-          "high": 403843990367.21234
+          "center": 309518584279.3059,
+          "low": 189813692610.0728,
+          "high": 504714663610.005
         },
         "forecastUsage180d": {
-          "center": 109609878972.70741,
-          "low": 66869462790.2904,
-          "high": 179668342874.08203
+          "center": 165717879968.20172,
+          "low": 101627250594.72389,
+          "high": 270226888757.1486
         }
       },
       "quality": {
@@ -103845,8 +104530,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 83,
-      "valueRank": 3,
-      "valueScore": 297.179893
+      "valueRank": 12,
+      "valueScore": 148.589947
     },
     {
       "matchKey": "minimaxminimaxm3",
@@ -104556,6 +105241,10 @@
           {
             "date": "2026-11-28",
             "value": 72628751238
+          },
+          {
+            "date": "2026-12-01",
+            "value": 83086374007
           }
         ],
         "promptUsdPerM": [
@@ -104961,6 +105650,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.3
           }
         ],
@@ -105368,20 +106061,24 @@
           {
             "date": "2026-11-30",
             "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.2
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.11552319855035972,
+        "momentumUsage": -0.32298938062910176,
         "forecastUsage90d": {
-          "center": 37333569670.74926,
-          "low": 24227809121.118397,
-          "high": 57528743824.62318
+          "center": 35965226237.26789,
+          "low": 23371078530.863388,
+          "high": 55346076416.186584
         },
         "forecastUsage180d": {
-          "center": 14407941890.113926,
-          "low": 9350106861.475492,
-          "high": 22201755828.504093
+          "center": 13847422550.169079,
+          "low": 8998391883.732933,
+          "high": 21309486601.664234
         }
       },
       "quality": {
@@ -107208,6 +107905,10 @@
           {
             "date": "2026-11-30",
             "value": 0.26
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.26
           }
         ],
         "completionUsdPerM": [
@@ -107613,6 +108314,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.38
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.38
           }
         ]
@@ -108780,6 +109485,10 @@
           {
             "date": "2026-11-30",
             "value": 0.27
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.27
           }
         ],
         "completionUsdPerM": [
@@ -109186,6 +109895,10 @@
           {
             "date": "2026-11-30",
             "value": 0.41
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.41
           }
         ]
       },
@@ -109457,7 +110170,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 85,
-      "valueRank": 16,
+      "valueRank": 15,
       "valueScore": 125.018226
     },
     {
@@ -110308,6 +111021,10 @@
           {
             "date": "2026-11-30",
             "value": 0.0605
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.0605
           }
         ],
         "completionUsdPerM": [
@@ -110713,6 +111430,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.4
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.4
           }
         ]
@@ -111876,6 +112597,10 @@
           {
             "date": "2026-11-30",
             "value": 0.4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.4
           }
         ],
         "completionUsdPerM": [
@@ -112282,6 +113007,10 @@
           {
             "date": "2026-11-30",
             "value": 1.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.75
           }
         ]
       },
@@ -112409,7 +113138,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 88,
-      "valueRank": 31,
+      "valueRank": 32,
       "valueScore": 51.248175
     },
     {
@@ -112833,6 +113562,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.3
           }
         ],
         "completionUsdPerM": [
@@ -113238,6 +113971,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.9
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.9
           }
         ]
@@ -114209,6 +114946,10 @@
           {
             "date": "2026-11-30",
             "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ],
         "completionUsdPerM": [
@@ -114614,6 +115355,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ]
@@ -115177,6 +115922,10 @@
           {
             "date": "2026-11-30",
             "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.1
           }
         ],
         "completionUsdPerM": [
@@ -115583,6 +116332,10 @@
           {
             "date": "2026-11-30",
             "value": 0.89
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.89
           }
         ]
       },
@@ -115710,7 +116463,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 91,
-      "valueRank": 18,
+      "valueRank": 17,
       "valueScore": 97.83595
     },
     {
@@ -115722,9 +116475,9 @@
       "provider": "openai",
       "createdAt": "2025-08-05T17:17:11.000Z",
       "contextLength": 131072,
-      "promptUsdPerM": 0.05,
-      "completionUsdPerM": 0.25,
-      "blendedUsdPerM": 0.1,
+      "promptUsdPerM": 0.03,
+      "completionUsdPerM": 0.187,
+      "blendedUsdPerM": 0.06925,
       "links": {
         "openrouter": "https://openrouter.ai/openai/gpt-oss-120b"
       },
@@ -117959,6 +118712,10 @@
           {
             "date": "2026-11-30",
             "value": 0.05
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.03
           }
         ],
         "completionUsdPerM": [
@@ -118365,6 +119122,10 @@
           {
             "date": "2026-11-30",
             "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.187
           }
         ]
       },
@@ -118582,8 +119343,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 92,
-      "valueRank": 9,
-      "valueScore": 244.47917
+      "valueRank": 3,
+      "valueScore": 353.038513
     },
     {
       "matchKey": "qwenqwen359b",
@@ -119063,6 +119824,10 @@
           {
             "date": "2026-11-30",
             "value": 0.085
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.085
           }
         ],
         "completionUsdPerM": [
@@ -119469,6 +120234,10 @@
           {
             "date": "2026-11-30",
             "value": 0.125
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.125
           }
         ]
       },
@@ -119560,7 +120329,7 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 93,
-      "valueRank": 11,
+      "valueRank": 10,
       "valueScore": 177.117211
     },
     {
@@ -119572,9 +120341,9 @@
       "provider": "openai",
       "createdAt": "2025-08-05T17:17:09.000Z",
       "contextLength": 131072,
-      "promptUsdPerM": 0.075,
-      "completionUsdPerM": 0.3,
-      "blendedUsdPerM": 0.13125,
+      "promptUsdPerM": 0.17,
+      "completionUsdPerM": 0.36,
+      "blendedUsdPerM": 0.2175,
       "links": {
         "openrouter": "https://openrouter.ai/openai/gpt-oss-20b"
       },
@@ -121117,6 +121886,10 @@
           {
             "date": "2026-11-30",
             "value": 0.075
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.17
           }
         ],
         "completionUsdPerM": [
@@ -121523,6 +122296,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.36
           }
         ]
       },
@@ -121677,8 +122454,8 @@
       ],
       "onEfficiencyFrontier": false,
       "performanceRank": 94,
-      "valueRank": 15,
-      "valueScore": 127.301585
+      "valueRank": 22,
+      "valueScore": 76.819922
     },
     {
       "matchKey": "alibabatongyideepresearch30ba3b",
@@ -122176,6 +122953,10 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ],
         "completionUsdPerM": [
@@ -122581,6 +123362,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 50
+          },
+          {
+            "date": "2026-12-02",
             "value": 50
           }
         ]
@@ -123568,6 +124353,10 @@
           {
             "date": "2026-11-30",
             "value": 1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1
           }
         ],
         "completionUsdPerM": [
@@ -123973,6 +124762,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 5
+          },
+          {
+            "date": "2026-12-02",
             "value": 5
           }
         ]
@@ -125629,6 +126422,14 @@
           {
             "date": "2026-11-24",
             "value": 78415302496
+          },
+          {
+            "date": "2026-11-30",
+            "value": 84030897128
+          },
+          {
+            "date": "2026-12-01",
+            "value": 85105936172
           }
         ],
         "promptUsdPerM": [
@@ -126034,6 +126835,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ],
@@ -126441,20 +127246,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.03569636531600154,
+        "momentumUsage": -0.03140549312863178,
         "forecastUsage90d": {
-          "center": 74639525772.50642,
-          "low": 48619892839.780556,
-          "high": 114583938428.31421
+          "center": 71290546266.30696,
+          "low": 46571992650.965645,
+          "high": 109128720882.48674
         },
         "forecastUsage180d": {
-          "center": 55549193553.70575,
-          "low": 36184525691.510284,
-          "high": 85277141139.67351
+          "center": 52498524226.9558,
+          "low": 34295723802.580185,
+          "high": 80362644097.36455
         }
       },
       "quality": null,
@@ -135851,6 +136660,10 @@
           {
             "date": "2026-11-30",
             "value": 0.27
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.27
           }
         ],
         "completionUsdPerM": [
@@ -136257,6 +137070,10 @@
           {
             "date": "2026-11-30",
             "value": 1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1
           }
         ]
       },
@@ -136506,9 +137323,9 @@
       "provider": "deepseek",
       "createdAt": "2026-04-24T03:17:46.000Z",
       "contextLength": 1048576,
-      "promptUsdPerM": 0.09,
-      "completionUsdPerM": 0.18,
-      "blendedUsdPerM": 0.1125,
+      "promptUsdPerM": 0.12,
+      "completionUsdPerM": 0.17,
+      "blendedUsdPerM": 0.1325,
       "links": {
         "openrouter": "https://openrouter.ai/deepseek/deepseek-v4-flash"
       },
@@ -137393,6 +138210,14 @@
           {
             "date": "2026-11-29",
             "value": 580246680416
+          },
+          {
+            "date": "2026-11-30",
+            "value": 647928887758
+          },
+          {
+            "date": "2026-12-01",
+            "value": 672197817932
           }
         ],
         "promptUsdPerM": [
@@ -137799,6 +138624,10 @@
           {
             "date": "2026-11-30",
             "value": 0.09
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.12
           }
         ],
         "completionUsdPerM": [
@@ -138205,20 +139034,24 @@
           {
             "date": "2026-11-30",
             "value": 0.18
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.17
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.20102115283460392,
+        "momentumUsage": -0.2219064572119498,
         "forecastUsage90d": {
-          "center": 3571358951156.106,
-          "low": 1784938958930.8618,
-          "high": 7145681197771.918
+          "center": 3412961777171.8076,
+          "low": 1699589955670.8235,
+          "high": 6853599042269.103
         },
         "forecastUsage180d": {
-          "center": 6886214809162.03,
-          "low": 3441679556870.3647,
-          "high": 13778143378648.25
+          "center": 6433290475261.877,
+          "low": 3203656116749.254,
+          "high": 12918748089945.047
         }
       },
       "quality": null,
@@ -138731,6 +139564,10 @@
           {
             "date": "2026-11-30",
             "value": 0.0456
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.0456
           }
         ],
         "completionUsdPerM": [
@@ -139136,6 +139973,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.27
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.27
           }
         ]
@@ -139916,6 +140757,10 @@
           {
             "date": "2026-11-30",
             "value": 0.2156
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.2156
           }
         ],
         "completionUsdPerM": [
@@ -140321,6 +141166,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.6468
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.6468
           }
         ]
@@ -145773,6 +146622,10 @@
           {
             "date": "2026-11-30",
             "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.1
           }
         ],
         "completionUsdPerM": [
@@ -146178,6 +147031,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.4
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.4
           }
         ]
@@ -147110,6 +147967,14 @@
           {
             "date": "2026-11-29",
             "value": 60237132942
+          },
+          {
+            "date": "2026-11-30",
+            "value": 86737439861
+          },
+          {
+            "date": "2026-12-01",
+            "value": 89992021523
           }
         ],
         "promptUsdPerM": [
@@ -147515,6 +148380,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.25
           }
         ],
@@ -147922,20 +148791,24 @@
           {
             "date": "2026-11-30",
             "value": 1.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.24732981968046056,
+        "momentumUsage": 0.026806784472571104,
         "forecastUsage90d": {
-          "center": 127633602376.7322,
-          "low": 91960824907.48363,
-          "high": 177144305437.1307
+          "center": 128305138964.79057,
+          "low": 92596372280.88358,
+          "high": 177784596515.69766
         },
         "forecastUsage180d": {
-          "center": 179462283966.10016,
-          "low": 129303720697.2406,
-          "high": 249077993987.03983
+          "center": 180241226151.71545,
+          "low": 130078060877.10289,
+          "high": 249749261217.5953
         }
       },
       "quality": null,
@@ -149101,6 +149974,10 @@
           {
             "date": "2026-11-30",
             "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.25
           }
         ],
         "completionUsdPerM": [
@@ -149506,6 +150383,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.5
           }
         ]
@@ -150294,6 +151175,10 @@
           {
             "date": "2026-11-30",
             "value": 0.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.75
           }
         ],
         "completionUsdPerM": [
@@ -150699,6 +151584,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 3.75
+          },
+          {
+            "date": "2026-12-02",
             "value": 3.75
           }
         ]
@@ -151730,6 +152619,10 @@
           {
             "date": "2026-11-30",
             "value": 0.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.75
           }
         ],
         "completionUsdPerM": [
@@ -152136,6 +153029,10 @@
           {
             "date": "2026-11-30",
             "value": 3.75
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3.75
           }
         ]
       },
@@ -152474,6 +153371,14 @@
           {
             "date": "2026-11-29",
             "value": 59545182962
+          },
+          {
+            "date": "2026-11-30",
+            "value": 82327406901
+          },
+          {
+            "date": "2026-12-01",
+            "value": 124559429072
           }
         ],
         "promptUsdPerM": [
@@ -152547,6 +153452,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.5
           }
         ],
@@ -152622,20 +153531,24 @@
           {
             "date": "2026-11-30",
             "value": 7.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 7.5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.8169307511637109,
+        "momentumUsage": -0.07440707087060622,
         "forecastUsage90d": {
-          "center": 5987686875.932869,
-          "low": 4776107703.826121,
-          "high": 7506613407.293454
+          "center": 63749144619.60761,
+          "low": 48774266305.30716,
+          "high": 83321672422.35779
         },
         "forecastUsage180d": {
-          "center": 500599409.315338,
-          "low": 399305565.7222042,
-          "high": 627588969.7495649
+          "center": 49031679373.41603,
+          "low": 37513980798.10266,
+          "high": 64085589719.63496
         }
       },
       "quality": null,
@@ -153021,6 +153934,14 @@
           {
             "date": "2026-11-29",
             "value": 674471275999
+          },
+          {
+            "date": "2026-11-30",
+            "value": 506040107033
+          },
+          {
+            "date": "2026-12-01",
+            "value": 504197351482
           }
         ],
         "promptUsdPerM": [
@@ -153070,6 +153991,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 3
+          },
+          {
+            "date": "2026-12-02",
             "value": 3
           }
         ],
@@ -153121,20 +154046,24 @@
           {
             "date": "2026-11-30",
             "value": 15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 15
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 3.2578189553289008,
+        "momentumUsage": 2.3518366540067492,
         "forecastUsage90d": {
-          "center": 33501989081798922000,
-          "low": 26630435944629460000,
-          "high": 42146635329990700000
+          "center": 2146127057347049500,
+          "low": 1565116293448080100,
+          "high": 2942823715757257700
         },
         "forecastUsage180d": {
-          "center": 1.6632473076978094e+27,
-          "low": 1.3221006304902527e+27,
-          "high": 2.092421365488795e+27
+          "center": 5.991897098774954e+24,
+          "low": 4.3697393152247294e+24,
+          "high": 8.216240890438856e+24
         }
       },
       "quality": null,
@@ -154345,6 +155274,10 @@
           {
             "date": "2026-11-29",
             "value": 104192044426
+          },
+          {
+            "date": "2026-11-30",
+            "value": 92812214338
           }
         ],
         "promptUsdPerM": [
@@ -154750,6 +155683,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.0765
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.0765
           }
         ],
@@ -155157,20 +156094,24 @@
           {
             "date": "2026-11-30",
             "value": 0.255
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.255
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.2322735608233699,
+        "momentumUsage": 0.1977850936978302,
         "forecastUsage90d": {
-          "center": 147538954082.91577,
-          "low": 115388710299.89574,
-          "high": 188647077476.6983
+          "center": 148782501019.2646,
+          "low": 116422207760.78012,
+          "high": 190137543646.588
         },
         "forecastUsage180d": {
-          "center": 254138722548.8895,
-          "low": 198759301327.96732,
-          "high": 324948265903.83826
+          "center": 256495732927.68176,
+          "low": 200707739849.01346,
+          "high": 327790353573.8113
         }
       },
       "quality": null,
@@ -156165,6 +157106,14 @@
           {
             "date": "2026-11-29",
             "value": 80042458678
+          },
+          {
+            "date": "2026-11-30",
+            "value": 95069202484
+          },
+          {
+            "date": "2026-12-01",
+            "value": 114017152272
           }
         ],
         "promptUsdPerM": [
@@ -156570,6 +157519,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.2
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.2
           }
         ],
@@ -156977,20 +157930,24 @@
           {
             "date": "2026-11-30",
             "value": 0.4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.4
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.18421929265299716,
+        "momentumUsage": 0.17506373613972098,
         "forecastUsage90d": {
-          "center": 147710495547.0974,
-          "low": 116544175076.7301,
-          "high": 187211334074.86337
+          "center": 150661888542.79346,
+          "low": 118934417078.93211,
+          "high": 190853120709.51404
         },
         "forecastUsage180d": {
-          "center": 244910435868.102,
-          "low": 193235318927.14743,
-          "high": 310404546798.80475
+          "center": 250594752494.23734,
+          "low": 197822694904.53033,
+          "high": 317444517718.02216
         }
       },
       "quality": null,
@@ -166642,6 +167599,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.3
           }
         ],
         "completionUsdPerM": [
@@ -167047,6 +168008,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.2
           }
         ]
@@ -169245,6 +170210,10 @@
           {
             "date": "2026-11-30",
             "value": 0.6
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.6
           }
         ],
         "completionUsdPerM": [
@@ -169638,6 +170607,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.5
           }
         ]
@@ -171278,6 +172251,14 @@
           {
             "date": "2026-11-29",
             "value": 95901928173
+          },
+          {
+            "date": "2026-11-30",
+            "value": 136559898292
+          },
+          {
+            "date": "2026-12-01",
+            "value": 118849076758
           }
         ],
         "promptUsdPerM": [
@@ -171683,6 +172664,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.192
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.192
           }
         ],
@@ -172090,20 +173075,24 @@
           {
             "date": "2026-11-30",
             "value": 16
+          },
+          {
+            "date": "2026-12-02",
+            "value": 16
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.547141680229083,
+        "momentumUsage": -0.3432586996162046,
         "forecastUsage90d": {
-          "center": 180962421409.71512,
-          "low": 127850322047.50285,
-          "high": 256138564518.43747
+          "center": 172342728301.22778,
+          "low": 121638947218.90138,
+          "high": 244181791090.8016
         },
         "forecastUsage180d": {
-          "center": 169055498659.4475,
-          "low": 119438056692.31168,
-          "high": 239285219623.25397
+          "center": 157277847126.47937,
+          "low": 111006202198.92372,
+          "high": 222837289329.22678
         }
       },
       "quality": null,
@@ -172615,6 +173604,14 @@
           {
             "date": "2026-11-29",
             "value": 569728057922
+          },
+          {
+            "date": "2026-11-30",
+            "value": 478084266077
+          },
+          {
+            "date": "2026-12-01",
+            "value": 628598874669
           }
         ],
         "promptUsdPerM": [
@@ -172768,6 +173765,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.253
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.253
           }
         ],
@@ -172923,20 +173924,24 @@
           {
             "date": "2026-11-30",
             "value": 8.8
+          },
+          {
+            "date": "2026-12-02",
+            "value": 8.8
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.05576032141357971,
+        "momentumUsage": -0.2050316392641747,
         "forecastUsage90d": {
-          "center": 10997744188707.258,
-          "low": 7548975104564.581,
-          "high": 16022092478104.76
+          "center": 8230667695982.218,
+          "low": 5642207338806.952,
+          "high": 12006629082158.066
         },
         "forecastUsage180d": {
-          "center": 151130290519743.06,
-          "low": 103737528451574.1,
-          "high": 220174560291785.75
+          "center": 86452057667444.31,
+          "low": 59263774488711.91,
+          "high": 126113436739651.1
         }
       },
       "quality": null,
@@ -173737,6 +174742,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -174142,6 +175151,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 30
+          },
+          {
+            "date": "2026-12-02",
             "value": 30
           }
         ]
@@ -175360,6 +176373,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -175765,6 +176782,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -177187,6 +178208,10 @@
           {
             "date": "2026-11-30",
             "value": 0.05
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.05
           }
         ],
         "completionUsdPerM": [
@@ -177592,6 +178617,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.4
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.4
           }
         ]
@@ -178407,6 +179436,10 @@
           {
             "date": "2026-11-30",
             "value": 15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 15
           }
         ],
         "completionUsdPerM": [
@@ -178812,6 +179845,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 120
+          },
+          {
+            "date": "2026-12-02",
             "value": 120
           }
         ]
@@ -179795,6 +180832,10 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
         "completionUsdPerM": [
@@ -180200,6 +181241,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 30
+          },
+          {
+            "date": "2026-12-02",
             "value": 30
           }
         ]
@@ -181087,6 +182132,10 @@
           {
             "date": "2026-11-30",
             "value": 30
+          },
+          {
+            "date": "2026-12-02",
+            "value": 30
           }
         ],
         "completionUsdPerM": [
@@ -181492,6 +182541,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 180
+          },
+          {
+            "date": "2026-12-02",
             "value": 180
           }
         ]
@@ -182633,6 +183686,14 @@
           {
             "date": "2026-11-29",
             "value": 125411252764
+          },
+          {
+            "date": "2026-11-30",
+            "value": 142909194370
+          },
+          {
+            "date": "2026-12-01",
+            "value": 168440673187
           }
         ],
         "promptUsdPerM": [
@@ -183038,6 +184099,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.2
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.2
           }
         ],
@@ -183445,20 +184510,24 @@
           {
             "date": "2026-11-30",
             "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.2
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.7474003925445734,
+        "momentumUsage": -0.4253560444028918,
         "forecastUsage90d": {
-          "center": 560069554922.4875,
-          "low": 191786131626.242,
-          "high": 1635560943282.2666
+          "center": 502564157287.1914,
+          "low": 174899512467.8464,
+          "high": 1444090544484.6084
         },
         "forecastUsage180d": {
-          "center": 740302370258.7688,
-          "low": 253503741772.4248,
-          "high": 2161891558597.7588
+          "center": 632895974607.8859,
+          "low": 220256848397.81732,
+          "high": 1818591873935.2812
         }
       },
       "quality": null,
@@ -184555,6 +185624,10 @@
           {
             "date": "2026-11-30",
             "value": 0.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.2
           }
         ],
         "completionUsdPerM": [
@@ -184960,6 +186033,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.2
           }
         ]
@@ -186191,6 +187268,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -186596,6 +187677,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 12
+          },
+          {
+            "date": "2026-12-02",
             "value": 12
           }
         ]
@@ -187501,6 +188586,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -187906,6 +188995,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 12
+          },
+          {
+            "date": "2026-12-02",
             "value": 12
           }
         ]
@@ -188534,6 +189627,14 @@
           {
             "date": "2026-11-29",
             "value": 96257701682
+          },
+          {
+            "date": "2026-11-30",
+            "value": 142951866983
+          },
+          {
+            "date": "2026-12-01",
+            "value": 154483254979
           }
         ],
         "promptUsdPerM": [
@@ -188675,6 +189776,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1
+          },
+          {
+            "date": "2026-12-02",
             "value": 1
           }
         ],
@@ -188818,20 +189923,24 @@
           {
             "date": "2026-11-30",
             "value": 5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.11604338971496811,
+        "momentumUsage": -0.24859774955813846,
         "forecastUsage90d": {
-          "center": 203683063546.45477,
-          "low": 150399196963.70978,
-          "high": 275844493941.544
+          "center": 210063584914.03564,
+          "low": 156494121301.1371,
+          "high": 281970398249.1746
         },
         "forecastUsage180d": {
-          "center": 287100479896.097,
-          "low": 211994462732.63922,
-          "high": 388815276088.2398
+          "center": 301593058390.49457,
+          "low": 224682163177.67612,
+          "high": 404831302952.177
         }
       },
       "quality": null,
@@ -189224,6 +190333,10 @@
           {
             "date": "2026-11-30",
             "value": 1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1
           }
         ],
         "completionUsdPerM": [
@@ -189365,6 +190478,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 5
+          },
+          {
+            "date": "2026-12-02",
             "value": 5
           }
         ]
@@ -189643,6 +190760,14 @@
           {
             "date": "2026-11-29",
             "value": 127130593287
+          },
+          {
+            "date": "2026-11-30",
+            "value": 123756081037
+          },
+          {
+            "date": "2026-12-01",
+            "value": 150660149883
           }
         ],
         "promptUsdPerM": [
@@ -189696,6 +190821,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 8
+          },
+          {
+            "date": "2026-12-02",
             "value": 8
           }
         ],
@@ -189751,20 +190880,24 @@
           {
             "date": "2026-11-30",
             "value": 40
+          },
+          {
+            "date": "2026-12-02",
+            "value": 40
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.4572293179513645,
+        "momentumUsage": 1.0297324938816734,
         "forecastUsage90d": {
-          "center": 44437072847720.18,
-          "low": 38582472918061.69,
-          "high": 51180064260453.13
+          "center": 58400756758252.36,
+          "low": 51951307667711.375,
+          "high": 65650866995525.8
         },
         "forecastUsage180d": {
-          "center": 15878745841769318,
-          "low": 13786715509194046,
-          "high": 18288226034646440
+          "center": 23986489659604920,
+          "low": 21337557479482960,
+          "high": 26964271179752452
         }
       },
       "quality": null,
@@ -190177,6 +191310,10 @@
           {
             "date": "2026-11-30",
             "value": 8
+          },
+          {
+            "date": "2026-12-02",
+            "value": 8
           }
         ],
         "completionUsdPerM": [
@@ -190230,6 +191367,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 40
+          },
+          {
+            "date": "2026-12-02",
             "value": 40
           }
         ]
@@ -190653,6 +191794,14 @@
           {
             "date": "2026-11-29",
             "value": 188586048244
+          },
+          {
+            "date": "2026-11-30",
+            "value": 294197087635
+          },
+          {
+            "date": "2026-12-01",
+            "value": 293645533245
           }
         ],
         "promptUsdPerM": [
@@ -190706,6 +191855,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2
+          },
+          {
+            "date": "2026-12-02",
             "value": 2
           }
         ],
@@ -190761,20 +191914,24 @@
           {
             "date": "2026-11-30",
             "value": 10
+          },
+          {
+            "date": "2026-12-02",
+            "value": 10
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.7028559571295805,
+        "momentumUsage": 0.7960853869060829,
         "forecastUsage90d": {
-          "center": 22125622826291.094,
-          "low": 18680082916377.36,
-          "high": 26206692317307.492
+          "center": 57403676845109.914,
+          "low": 48782405656718.89,
+          "high": 67548577627064.125
         },
         "forecastUsage180d": {
-          "center": 2119414124022534.8,
-          "low": 1789365744942459,
-          "high": 2510339902170562.5
+          "center": 11907141799105326,
+          "low": 10118846969042396,
+          "high": 14011480384846522
         }
       },
       "quality": null,
@@ -191088,6 +192245,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -191141,6 +192302,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 10
+          },
+          {
+            "date": "2026-12-02",
             "value": 10
           }
         ]
@@ -191401,9 +192566,9 @@
       "provider": "openai",
       "createdAt": "2025-10-29T15:47:16.000Z",
       "contextLength": 131072,
-      "promptUsdPerM": 0.075,
-      "completionUsdPerM": 0.3,
-      "blendedUsdPerM": 0.13125,
+      "promptUsdPerM": 0.17,
+      "completionUsdPerM": 0.36,
+      "blendedUsdPerM": 0.2175,
       "links": {
         "openrouter": "https://openrouter.ai/openai/gpt-oss-safeguard-20b"
       },
@@ -191822,6 +192987,10 @@
           {
             "date": "2026-11-30",
             "value": 0.075
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.17
           }
         ],
         "completionUsdPerM": [
@@ -192228,6 +193397,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.36
           }
         ]
       },
@@ -192681,6 +193854,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -193086,6 +194263,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 8
+          },
+          {
+            "date": "2026-12-02",
             "value": 8
           }
         ]
@@ -193531,6 +194712,10 @@
           {
             "date": "2026-11-30",
             "value": 20
+          },
+          {
+            "date": "2026-12-02",
+            "value": 20
           }
         ],
         "completionUsdPerM": [
@@ -193936,6 +195121,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 80
+          },
+          {
+            "date": "2026-12-02",
             "value": 80
           }
         ]
@@ -198064,6 +199253,10 @@
           {
             "date": "2026-11-30",
             "value": 0.12
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.12
           }
         ],
         "completionUsdPerM": [
@@ -198469,6 +199662,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.24
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.24
           }
         ]
@@ -199505,6 +200702,10 @@
           {
             "date": "2026-11-30",
             "value": 0.14
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.14
           }
         ],
         "completionUsdPerM": [
@@ -199910,6 +201111,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.8
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.8
           }
         ]
@@ -201535,6 +202740,10 @@
           {
             "date": "2026-11-30",
             "value": 0.12
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.12
           }
         ],
         "completionUsdPerM": [
@@ -201940,6 +203149,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.5
           }
         ]
@@ -202441,6 +203654,10 @@
           {
             "date": "2026-11-30",
             "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.1
           }
         ],
         "completionUsdPerM": [
@@ -202846,6 +204063,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.3
           }
         ]
@@ -203909,6 +205130,10 @@
           {
             "date": "2026-11-30",
             "value": 0.08
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.08
           }
         ],
         "completionUsdPerM": [
@@ -204314,6 +205539,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.28
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.28
           }
         ]
@@ -205372,6 +206601,10 @@
           {
             "date": "2026-11-30",
             "value": 0.07
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.07
           }
         ],
         "completionUsdPerM": [
@@ -205777,6 +207010,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.28
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.28
           }
         ]
@@ -206222,6 +207459,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.3
           }
         ],
         "completionUsdPerM": [
@@ -206627,6 +207868,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1
+          },
+          {
+            "date": "2026-12-02",
             "value": 1
           }
         ]
@@ -207064,6 +208309,10 @@
           {
             "date": "2026-11-30",
             "value": 0.195
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.195
           }
         ],
         "completionUsdPerM": [
@@ -207469,6 +208718,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.975
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.975
           }
         ]
@@ -208075,6 +209328,10 @@
           {
             "date": "2026-11-30",
             "value": 0.12
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.12
           }
         ],
         "completionUsdPerM": [
@@ -208480,6 +209737,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.8
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.8
           }
         ]
@@ -210450,6 +211711,10 @@
           {
             "date": "2026-11-30",
             "value": 0.1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.1
           }
         ],
         "completionUsdPerM": [
@@ -210855,6 +212120,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.1
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.1
           }
         ]
@@ -212227,6 +213496,10 @@
           {
             "date": "2026-11-30",
             "value": 0.21
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.21
           }
         ],
         "completionUsdPerM": [
@@ -212632,6 +213905,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.9
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.9
           }
         ]
@@ -213512,6 +214789,10 @@
           {
             "date": "2026-11-30",
             "value": 0.15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.15
           }
         ],
         "completionUsdPerM": [
@@ -213917,6 +215198,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.6
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.6
           }
         ]
@@ -215536,6 +216821,10 @@
           {
             "date": "2026-11-30",
             "value": 0.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.25
           }
         ],
         "completionUsdPerM": [
@@ -215941,6 +217230,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.75
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.75
           }
         ]
@@ -217085,6 +218378,10 @@
           {
             "date": "2026-11-30",
             "value": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.5
           }
         ],
         "completionUsdPerM": [
@@ -217490,6 +218787,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 3.6
+          },
+          {
+            "date": "2026-12-02",
             "value": 3.6
           }
         ]
@@ -217990,6 +219291,10 @@
           {
             "date": "2026-11-30",
             "value": 0.26
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.26
           }
         ],
         "completionUsdPerM": [
@@ -218395,6 +219700,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.56
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.56
           }
         ]
@@ -219027,6 +220336,10 @@
           {
             "date": "2026-11-30",
             "value": 0.3
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.3
           }
         ],
         "completionUsdPerM": [
@@ -219432,6 +220745,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.8
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.8
           }
         ]
@@ -219995,6 +221312,10 @@
           {
             "date": "2026-11-30",
             "value": 0.26
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.26
           }
         ],
         "completionUsdPerM": [
@@ -220400,6 +221721,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.08
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.08
           }
         ]
@@ -220837,6 +222162,10 @@
           {
             "date": "2026-11-30",
             "value": 0.26
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.26
           }
         ],
         "completionUsdPerM": [
@@ -221242,6 +222571,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.6
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.6
           }
         ]
@@ -221802,6 +223135,10 @@
           {
             "date": "2026-11-30",
             "value": 0.14
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.14
           }
         ],
         "completionUsdPerM": [
@@ -222207,6 +223544,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1
+          },
+          {
+            "date": "2026-12-02",
             "value": 1
           }
         ]
@@ -222689,6 +224030,10 @@
           {
             "date": "2026-11-30",
             "value": 0.065
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.065
           }
         ],
         "completionUsdPerM": [
@@ -223095,6 +224440,10 @@
           {
             "date": "2026-11-30",
             "value": 0.26
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.26
           }
         ]
       },
@@ -223228,9 +224577,9 @@
       "provider": "qwen",
       "createdAt": "2026-04-27T01:57:44.000Z",
       "contextLength": 262144,
-      "promptUsdPerM": 0.32,
-      "completionUsdPerM": 3.2,
-      "blendedUsdPerM": 1.04,
+      "promptUsdPerM": 0.25,
+      "completionUsdPerM": 2,
+      "blendedUsdPerM": 0.6875,
       "links": {
         "openrouter": "https://openrouter.ai/qwen/qwen3.6-27b"
       },
@@ -223640,6 +224989,10 @@
           {
             "date": "2026-11-30",
             "value": 0.32
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.25
           }
         ],
         "completionUsdPerM": [
@@ -224046,6 +225399,10 @@
           {
             "date": "2026-11-30",
             "value": 3.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ]
       },
@@ -224533,6 +225890,10 @@
           {
             "date": "2026-11-30",
             "value": 0.1875
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.1875
           }
         ],
         "completionUsdPerM": [
@@ -224938,6 +226299,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 1.125
+          },
+          {
+            "date": "2026-12-02",
             "value": 1.125
           }
         ]
@@ -226001,6 +227366,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -226407,6 +227776,10 @@
           {
             "date": "2026-11-30",
             "value": 6
+          },
+          {
+            "date": "2026-12-02",
+            "value": 6
           }
         ]
       },
@@ -226754,6 +228127,10 @@
           {
             "date": "2026-11-27",
             "value": 105774859905
+          },
+          {
+            "date": "2026-12-01",
+            "value": 83653282753
           }
         ],
         "promptUsdPerM": [
@@ -227159,6 +228536,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.06
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.06
           }
         ],
@@ -227566,20 +228947,24 @@
           {
             "date": "2026-11-30",
             "value": 1.96
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.96
           }
         ]
       },
       "metrics": {
-        "momentumUsage": 0.2618318285071402,
+        "momentumUsage": -0.28211130713849797,
         "forecastUsage90d": {
-          "center": 453930953606.0259,
-          "low": 353790830753.5486,
-          "high": 582415632996.4729
+          "center": 454745750307.5975,
+          "low": 352933498378.813,
+          "high": 585928222661.5468
         },
         "forecastUsage180d": {
-          "center": 1598420911144.4492,
-          "low": 1245798854551.019,
-          "high": 2050852270292.5786
+          "center": 1551268956847.4624,
+          "low": 1203957990803.1958,
+          "high": 1998770218613.0352
         }
       },
       "quality": null,
@@ -228118,6 +229503,14 @@
           {
             "date": "2026-11-29",
             "value": 73129025571
+          },
+          {
+            "date": "2026-11-30",
+            "value": 108860007967
+          },
+          {
+            "date": "2026-12-01",
+            "value": 182801580030
           }
         ],
         "promptUsdPerM": [
@@ -228503,6 +229896,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 0.15
+          },
+          {
+            "date": "2026-12-02",
             "value": 0.15
           }
         ],
@@ -228890,20 +230287,24 @@
           {
             "date": "2026-11-30",
             "value": 0.47
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.47
           }
         ]
       },
       "metrics": {
-        "momentumUsage": -0.35339992812367615,
+        "momentumUsage": -0.24154249779066841,
         "forecastUsage90d": {
-          "center": 601173285247.66,
-          "low": 449265202536.5668,
-          "high": 804445385164.3416
+          "center": 594789945812.0198,
+          "low": 444360724854.0372,
+          "high": 796143898080.2654
         },
         "forecastUsage180d": {
-          "center": 2193153292140.9749,
-          "low": 1638974123045.9783,
-          "high": 2934714645701.4946
+          "center": 2118565265062.8086,
+          "low": 1582755733284.4053,
+          "high": 2835762138113.919
         }
       },
       "quality": null,
@@ -229746,6 +231147,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -230095,6 +231500,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 6
+          },
+          {
+            "date": "2026-12-02",
             "value": 6
           }
         ]
@@ -230590,6 +231999,10 @@
           {
             "date": "2026-11-30",
             "value": 4
+          },
+          {
+            "date": "2026-12-02",
+            "value": 4
           }
         ],
         "completionUsdPerM": [
@@ -230863,6 +232276,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 12
+          },
+          {
+            "date": "2026-12-02",
             "value": 12
           }
         ]
@@ -231281,6 +232698,10 @@
           {
             "date": "2026-11-30",
             "value": 0.15
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.15
           }
         ],
         "completionUsdPerM": [
@@ -231559,6 +232980,10 @@
           {
             "date": "2026-11-30",
             "value": 0.47
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.47
           }
         ]
       },
@@ -231672,6 +233097,10 @@
           {
             "date": "2026-11-30",
             "value": 1.425
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.425
           }
         ],
         "completionUsdPerM": [
@@ -231733,6 +233162,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4.275
+          },
+          {
+            "date": "2026-12-02",
             "value": 4.275
           }
         ]
@@ -237759,6 +239192,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -238164,6 +239601,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.5
           }
         ]
@@ -238710,6 +240151,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -239115,6 +240560,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.5
           }
         ]
@@ -239750,6 +241199,10 @@
           {
             "date": "2026-11-30",
             "value": 1.25
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.25
           }
         ],
         "completionUsdPerM": [
@@ -240155,6 +241608,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 2.5
+          },
+          {
+            "date": "2026-12-02",
             "value": 2.5
           }
         ]
@@ -240853,6 +242310,10 @@
           {
             "date": "2026-11-30",
             "value": 2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 2
           }
         ],
         "completionUsdPerM": [
@@ -241258,6 +242719,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 6
+          },
+          {
+            "date": "2026-12-02",
             "value": 6
           }
         ]
@@ -248363,6 +249828,10 @@
           {
             "date": "2026-11-30",
             "value": 1
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1
           }
         ],
         "completionUsdPerM": [
@@ -248768,6 +250237,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 3.2
+          },
+          {
+            "date": "2026-12-02",
             "value": 3.2
           }
         ]
@@ -249430,6 +250903,10 @@
           {
             "date": "2026-11-30",
             "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.2
           }
         ],
         "completionUsdPerM": [
@@ -249835,6 +251312,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4
+          },
+          {
+            "date": "2026-12-02",
             "value": 4
           }
         ]
@@ -250293,6 +251774,10 @@
           {
             "date": "2026-11-30",
             "value": 1.2
+          },
+          {
+            "date": "2026-12-02",
+            "value": 1.2
           }
         ],
         "completionUsdPerM": [
@@ -250698,6 +252183,10 @@
           },
           {
             "date": "2026-11-30",
+            "value": 4
+          },
+          {
+            "date": "2026-12-02",
             "value": 4
           }
         ]
